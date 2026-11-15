@@ -1,0 +1,853 @@
+{
+ "week": "2026-W46",
+ "gegenereerd_op": "2026-11-15T21:56:00Z",
+ "venster_dagen": 9,
+ "cutoff": "2026-11-06",
+ "n_feeds": 26,
+ "n_ok": 19,
+ "n_error": 7,
+ "n_items_totaal": 99,
+ "bronnen": [
+  {
+   "id": "EUROPOL-NEWS",
+   "url": "https://www.europol.europa.eu/cms/api/rss/news",
+   "status": "ok",
+   "laatste_pubdate_gezien": null,
+   "n_in_window": 0,
+   "items": [],
+   "fout": null
+  },
+  {
+   "id": "FATF-NEWS",
+   "url": "https://www.fatf-gafi.org/en/publications/All-Publications.html?hf=10&b=0&s=desc(fatfdocument_date)",
+   "status": "error",
+   "laatste_pubdate_gezien": null,
+   "n_in_window": 0,
+   "items": [],
+   "fout": "HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "DNB-NIEUWS",
+   "url": "https://www.dnb.nl/rss/persberichten/",
+   "status": "error",
+   "laatste_pubdate_gezien": null,
+   "n_in_window": 0,
+   "items": [],
+   "fout": "HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "DNB-PUB",
+   "url": "https://www.dnb.nl/rss/publicaties/",
+   "status": "error",
+   "laatste_pubdate_gezien": null,
+   "n_in_window": 0,
+   "items": [],
+   "fout": "HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "EBA-NEWS",
+   "url": "https://www.eba.europa.eu/news-press/news/rss.xml",
+   "status": "ok",
+   "laatste_pubdate_gezien": "2026-11-13",
+   "n_in_window": 4,
+   "items": [
+    {
+     "titel": "​The EBA supports the NGFS Declaration on the macro-financial dimension of the energy transition on the occasion of COP31",
+     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-supports-ngfs-declaration-macro-financial-dimension-energy-transition-occasion-cop31",
+     "datum": "2026-11-13",
+     "samenvatting": "​As an active member of the Network for Greening the Financial System (NGFS), the European Banking Authority (EBA) welcomes the publication of the NGFS Declaration on the macro-financial dimension of the energy transition on the occasion of the 2026 United Nations Climate Change Conference (COP31) i"
+    },
+    {
+     "titel": "The EBA streamlines the 2027 EU-wide stress test with more than 55% reduction in requested data",
+     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-streamlines-2027-eu-wide-stress-test-more-55-reduction-requested-data",
+     "datum": "2026-11-09",
+     "samenvatting": "The European Banking Authority (EBA) today released the final methodology, draft templates, and template guidance for its 2027 EU-wide stress test, together with the key milestones for the exercise. Following extensive engagement with industry participants, the EBA has significantly streamlined the "
+    },
+    {
+     "titel": "The EBA publishes consumer factsheet on white-labelled financial products and services",
+     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-consumer-factsheet-white-labelled-financial-products-and-services",
+     "datum": "2026-11-09",
+     "samenvatting": "The European Banking Authority (EBA) published today a factsheet to help consumers identify when a banking or payment product or service is white labelled, i.e. marketed under one brand but provided by another company. As consumers increasingly access financial products and services through online p"
+    },
+    {
+     "titel": "The EBA outlines next steps on supervisory reporting simplification and extends implementation timelines following consultation feedback on the ITS",
+     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-outlines-next-steps-supervisory-reporting-simplification-and-extends-implementation-timelines",
+     "datum": "2026-11-06",
+     "samenvatting": "The European Banking Authority (EBA) today outlines the way forward for the finalisation of proposals to simplify EU supervisory reporting, following extensive dialogue with the banking industry and feedback received during the public consultation. The package that is currently being finalised will "
+    }
+   ],
+   "fout": null
+  },
+  {
+   "id": "ECB-NEWS",
+   "url": "https://www.ecb.europa.eu/rss/press.html",
+   "status": "ok",
+   "laatste_pubdate_gezien": "2026-11-13",
+   "n_in_window": 5,
+   "items": [
+    {
+     "titel": "Isabel Schnabel: Made in Europe",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261113~3883f1f187.en.html",
+     "datum": "2026-11-13",
+     "samenvatting": ""
+    },
+    {
+     "titel": "Philip R. Lane: The science and practice of monetary policy communication: the ECB experience",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261110_1~9725b7aa07.en.html",
+     "datum": "2026-11-10",
+     "samenvatting": ""
+    },
+    {
+     "titel": "Piero Cipollone: Cash and the digital euro: two sides of the same coin",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261110~9422461bad.en.html",
+     "datum": "2026-11-10",
+     "samenvatting": ""
+    },
+    {
+     "titel": "Christine Lagarde: Interview with Yomiuri Shimbun",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261107~e7b86fc4ce.en.html",
+     "datum": "2026-11-07",
+     "samenvatting": ""
+    },
+    {
+     "titel": "ECB publishes consolidated banking data for end-June 2026",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261106~356f2fc73a.en.html",
+     "datum": "2026-11-06",
+     "samenvatting": ""
+    }
+   ],
+   "fout": null
+  },
+  {
+   "id": "EUCOUNCIL-PRESS",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/?filters=2031&rss",
+   "status": "error",
+   "laatste_pubdate_gezien": null,
+   "n_in_window": 0,
+   "items": [],
+   "fout": "HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "RIJKSOVERHEID-FIN",
+   "url": "https://www.rijksoverheid.nl/api/rss?query=%7B%22filters%22%3A%5B%7B%22field%22%3A%22content_type%22%2C%22values%22%3A%5B%22pro%3AnewsDocument%22%5D%2C%22type%22%3A%22all%22%7D%2C%7B%22field%22%3A%22ministry%22%2C%22values%22%3A%5B%22Ministerie%20van%20Financi%C3%ABn%22%5D%2C%22type%22%3A%22all%22%7D%5D%2C%22resultSearchTerm%22%3A%22%22%7D",
+   "status": "ok",
+   "laatste_pubdate_gezien": "2026-10-29",
+   "n_in_window": 0,
+   "items": [],
+   "fout": null
+  },
+  {
+   "id": "RIJKSOVERHEID-JenV",
+   "url": "https://www.rijksoverheid.nl/api/rss?query=%7B%22filters%22%3A%5B%7B%22field%22%3A%22content_type%22%2C%22values%22%3A%5B%22pro%3AnewsDocument%22%5D%2C%22type%22%3A%22all%22%7D%2C%7B%22field%22%3A%22ministry%22%2C%22values%22%3A%5B%22Ministerie%20van%20Justitie%20en%20Veiligheid%22%5D%2C%22type%22%3A%22all%22%7D%5D%2C%22resultSearchTerm%22%3A%22%22%7D",
+   "status": "ok",
+   "laatste_pubdate_gezien": "2026-11-13",
+   "n_in_window": 4,
+   "items": [
+    {
+     "titel": "Voordracht kandidaten Hof van Justitie van de Europese Unie",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/13/voordracht-kandidaten-hof-van-justitie-van-de-europese-unie",
+     "datum": "2026-11-13",
+     "samenvatting": "De ministerraad heeft op voorstel van minister Berendsen van Buitenlandse Zaken en staatssecretaris Van Bruggen van Justitie en Veiligheid ingestemd met de voordracht van kandidaten voor 2 functies in het Hof van Justitie van de Europese Unie."
+    },
+    {
+     "titel": "De asielinstroom van week 45 bedroeg ongeveer 790",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/09/de-asielinstroom-van-week-45-bedroeg-ongeveer-790",
+     "datum": "2026-11-09",
+     "samenvatting": "De asielinstroom van week 45, bestaande uit eerste asielaanvragen, herhaalde asielaanvragen, hervestiging, herplaatsing en nareizigers, bedroeg circa 790. De totale asielinstroom is als volgt onderverdeeld: • 550 eerste aanvragen, • ..."
+    },
+    {
+     "titel": "Wetsvoorstel voor gelijkwaardige regeling achternaam kind in consultatie",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/06/wetsvoorstel-voor-gelijkwaardige-regeling-achternaam-kind-in-consultatie",
+     "datum": "2026-11-06",
+     "samenvatting": "Het wetsvoorstel om de regels voor de achternaam van pasgeboren kinderen te wijzigen gaat in consultatie. Met dit voorstel wil het kabinet een gelijkwaardige regeling voor beide ouders introduceren voor het vastleggen van de achternaam van een..."
+    },
+    {
+     "titel": "Wetsvoorstel voor effectiever afpakken crimineel vermogen naar Tweede Kamer",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/06/wetsvoorstel-voor-effectiever-afpakken-crimineel-vermogen-naar-tweede-kamer",
+     "datum": "2026-11-06",
+     "samenvatting": "Het wordt mogelijk om crimineel vermogen effectiever af te pakken, ook zonder dat een verdachte is veroordeeld voor een misdrijf of als geen verdachte in beeld is. De ministerraad heeft er op voorstel van minister Van Weel van Justitie en..."
+    }
+   ],
+   "fout": null
+  },
+  {
+   "id": "OM-NL",
+   "url": "https://www.om.nl/api/rss?query=%7B%22filters%22%3A%5B%7B%22field%22%3A%22content_type%22%2C%22values%22%3A%5B%22pro%3AnewsDocument%22%5D%2C%22type%22%3A%22all%22%7D%5D%2C%22resultSearchTerm%22%3A%22%22%7D",
+   "status": "ok",
+   "laatste_pubdate_gezien": "2026-11-13",
+   "n_in_window": 20,
+   "items": [
+    {
+     "titel": "OM eist tot acht jaar cel voor golf aan woninginbraken in Noord- en Midden-Limburg",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/13/om-eist-tot-acht-jaar-cel-voor-golf-aan-woninginbraken-in-noord-en-midden-limburg",
+     "datum": "2026-11-13",
+     "samenvatting": "Het Openbaar Ministerie (OM) Limburg heeft tot acht jaar cel geëist tegen twee mannen (32 en 38 jaar oud) zonder vaste woon- en of verblijfplaats voor de rol die zij zouden hebben gehad bij een golf aan woninginbraken. De inbraken vonden plaats in..."
+    },
+    {
+     "titel": "Verdachte in onderzoek dode man in tuin Swolgen blijft 14 dagen langer vastzitten",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/13/verdachte-in-zaak-dode-man-in-tuin-swolgen-blijft-14-dagen-langer-vastzitten",
+     "datum": "2026-11-13",
+     "samenvatting": "De 46-jarige man uit het Limburgse Swolgen, die verdacht wordt van betrokkenheid bij de dood van een 46-jarige man uit Oss, blijft twee weken langer vastzitten. Dat heeft de rechter-commissaris vandaag bepaald."
+    },
+    {
+     "titel": "Aanhoudingen en getuigenoproep in onderzoek naar spoorincidenten Prinsjesdag",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/13/aanhoudingen-en-getuigenoproep-in-onderzoek-naar-spoorincidenten-prinsjesdag",
+     "datum": "2026-11-13",
+     "samenvatting": "In het lopende onderzoek naar wie er verantwoordelijk zijn voor de incidenten op het spoor op Prinsjesdag zijn donderdag 12 november twee personen aangehouden die verdacht worden van betrokkenheid bij de incidenten. De man en de vrouw zijn..."
+    },
+    {
+     "titel": "Verdachten in Rotterdams drugsonderzoek langer vast",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/12/verdachten-in-rotterdams-drugsonderzoek-langer-vast",
+     "datum": "2026-11-13",
+     "samenvatting": "Negen verdachten in een groot drugsonderzoek blijven langer in voorarrest. Dat heeft de rechter-commissaris van de rechtbank Rotterdam gisteren besloten. Ze worden allen verdacht van deelname aan een criminele organisatie gericht op het plegen van..."
+    },
+    {
+     "titel": "OM acht bewezen dat man medebewoner met dumbell doodsloeg en eist zes jaar cel en TBS met dwangverpleging",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/12/om-acht-bewezen-dat-man-medebewoner-met-dumbell-doodsloeg-en-eist-zes-jaar-cel-en-tbs-met-dwangverpleging",
+     "datum": "2026-11-12",
+     "samenvatting": "Op 28 november 2025 ’s ochtends vroeg krijgt de politie een melding vanuit een zorg- en welzijnsorganisatie aan het Anton de Komplein in Amsterdam. Ter plaatse treffen agenten het slachtoffer aan achter zijn voordeur op de derde etage, liggend in..."
+    },
+    {
+     "titel": "Eis: vijf jaar celstraf voor smokkel 100 kilo cocaïne",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/12/eis-vijf-jaar-celstraf-voor-smokkel-100-kilo-cocaine",
+     "datum": "2026-11-12",
+     "samenvatting": "Een 50-jarige verdachte uit Eindhoven hoorde in de rechtbank vijf jaar cel tegen zich eisen voor de smokkel van cocaïne. Het Rotterdamse Openbaar Ministerie denkt dat hij verantwoordelijk is voor de logistiek rondom de lading, die in een stalen..."
+    },
+    {
+     "titel": "OM eist tot 20 jaar gevangenisstraf voor poging tot liquidatie Iraanse activist",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/12/om-eist-tot-20-jaar-gevangenisstraf-voor-poging-tot-liquidatie-iraanse-activist",
+     "datum": "2026-11-12",
+     "samenvatting": "Het Openbaar Ministerie in Noord-Holland heeft vandaag tot 20 jaar gevangenisstraf geëist tegen zes mensen die verdacht worden van een poging tot liquidatie van een Iraanse activist. De poging vond plaats op 6 juni 2024 in Haarlem. In deze zaak..."
+    },
+    {
+     "titel": "Lading cocaïne aangetroffen in container met vlees uit Argentinië",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/12/lading-cocaine-aangetroffen-in-container-met-vlees-uit-argentinie",
+     "datum": "2026-11-12",
+     "samenvatting": "Het HARC-team heeft in de vroege ochtend van woensdag 11 november 19 kilo cocaïne gevonden. De drugs waren verstopt in de inspectieluiken van een reefercontainer met vlees, afkomstig uit Argentinië."
+    },
+    {
+     "titel": "OM eist 12 jaar cel in omvangrijk onderzoek naar online seksueel misbruik minderjarigen via game",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/12/om-eist-12-jaar-cel-in-omvangrijk-onderzoek-naar-online-seksueel-misbruik-minderjarigen-via-game",
+     "datum": "2026-11-12",
+     "samenvatting": "Het Openbaar Ministerie (OM) heeft voor de rechtbank Rotterdam een celstraf van 12 jaar en TBS met dwangverpleging geëist tegen een man (41) uit het Limburgse Herten. De man wordt verdacht van het plegen van online misbruik van een groot aantal..."
+    },
+    {
+     "titel": "OM in hoger beroep na niet-ontvankelijkheid in poging doodslag Beverwijk",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/12/om-in-hoger-beroep-na-niet-ontvankelijkheid-in-poging-doodslag-beverwijk",
+     "datum": "2026-11-12",
+     "samenvatting": "Het Openbaar Ministerie Noord-Holland (OM) heeft hoger beroep ingesteld tegen een uitspraak van de rechtbank waarin het OM niet-ontvankelijk is verklaard. Het betreft een zaak waarin drie jongemannen werden verdacht van het medeplegen van een..."
+    },
+    {
+     "titel": "Werkstraffen van 180 uur geëist tegen vijf beveiligers voor dood door schuld",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/11/werkstraffen-van-180-uur-geeist-tegen-vijf-beveiligers-voor-dood-door-schuld",
+     "datum": "2026-11-11",
+     "samenvatting": "Het Openbaar Ministerie Zeeland-West-Brabant eist tegen vijf beveiligers (23, 26, 31, 38 en 63 jaar) werkstraffen van 180 uur voor het medeplegen van dood door schuld. Het OM verwijt het vijftal, vier mannen en een vrouw, dat door hun handelen een..."
+    },
+    {
+     "titel": "Man verdacht van oplichting bank blijft langer vastzitten",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/10/man-verdacht-van-oplichting-bank-blijft-langer-vastzitten",
+     "datum": "2026-11-10",
+     "samenvatting": "Een 38-jarige man uit Almere die ervan verdacht wordt een bank te hebben opgelicht blijft langer vastzitten. De Raadkamer van de Amsterdamse rechtbank heeft dat gisteren besloten. De man wordt ook verdacht van het vervalsen van..."
+    },
+    {
+     "titel": "OM eist in hoger beroep gevangenisstraf in coldcase Ewoud Siegers",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/09/om-eist-gevangenisstraf-in-hoger-beroep-coldcase-ewoud-siegers",
+     "datum": "2026-11-09",
+     "samenvatting": "In hoger beroep eist het Openbaar Ministerie (OM) tien jaar en zes maanden gevangenisstraf tegen een 55-jarige verdachte voor doodslag op Ewoud Siegers in 2014."
+    },
+    {
+     "titel": "OM: Celstraf en beroepsverbod voor rijinstructeur verdacht van verkrachten en aanranden leerlingen",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/09/om-celstraf-en-beroepsverbod-voor-rijinstructeur-verdacht-van-verkrachten-en-aanranden-leerlingen",
+     "datum": "2026-11-09",
+     "samenvatting": "Het Openbaar Ministerie (OM) eist vijf jaar gevangenisstraf en een beroepsverbod van vijf jaar tegen een 63-jarige rijinstructeur uit Rhenen. De man wordt verdacht van het verkrachten van een minderjarig slachtoffer in Rhenen in 2025 en het..."
+    },
+    {
+     "titel": "OM eist gevangenisstraf tegen KMar-medewerker voor diefstal crypto en computervredebreuk tijdens werk",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/09/om-eist-gevangenisstraf-tegen-kmar-medewerker-voor-diefstal-crypto-en-computervredebreuk-tijdens-werk",
+     "datum": "2026-11-09",
+     "samenvatting": "Het Openbaar Ministerie Oost-Nederland eist een gevangenisstraf van 6 maanden tegen een voormalig opsporingsambtenaar van de Koninklijke Marechaussee. Hij wordt ervan verdacht dat hij systemen -waar hij als KMar-medewerker toegang toe had-..."
+    },
+    {
+     "titel": "8 jaar gevangenisstraf en tbs geëist na poging doodslag op baby",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/06/8-jaar-gevangenisstraf-en-tbs-geeist-na-poging-doodslag-op-baby",
+     "datum": "2026-11-06",
+     "samenvatting": "De poging doodslag op een vijf dagen oude baby was in augustus 2024 het dramatische sluitstuk van een langdurige periode van intiem terreur. Een 34-jarige man uit Arnhem staat terecht voor de poging doodslag, voor verkrachting van zijn partner,..."
+    },
+    {
+     "titel": "Man niet langer verdacht van betrokkenheid overleden vrouw Veenendaal",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/06/man-niet-langer-verdacht-van-betrokkenheid-overleden-vrouw-veenendaal",
+     "datum": "2026-11-06",
+     "samenvatting": "Een 83-jarige vrouw die op 15 januari 2026 dood in haar woning werd aangetroffen, is zeer waarschijnlijk om het leven gekomen door een noodlottig ongeval. Haar huisgenoot die eerder werd aangehouden vanwege mogelijke betrokkenheid bij haar dood,..."
+    },
+    {
+     "titel": "Geen vervolging ex-politicus Frans Timmermans",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/06/geen-vervolging-ex-politicus-frans-timmermans",
+     "datum": "2026-11-06",
+     "samenvatting": "Ex-politicus Frans Timmermans wordt niet strafrechtelijk vervolgd vanwege zijn uitspraken in een interview, gepubliceerd in het Belgische dagblad De Morgen op 25 juli 2026. Het Openbaar Ministerie (OM) is van oordeel dat de uitingen van de heer..."
+    },
+    {
+     "titel": "Eis: 6 maanden cel in onderzoek naar doorspelen politie-informatie",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/06/eis-6-maanden-cel-in-onderzoek-naar-doorspelen-politie-informatie",
+     "datum": "2026-11-06",
+     "samenvatting": "Het Openbaar Ministerie (OM) wil dat een 28-jarige vrouw uit Rotterdam zes maanden de cel ingaat. Ze zou twee jaar lang, zowel in haar functie bij de Zeehavenpolitie als in opleiding bij de politie-eenheid Rotterdam, de politiesystemen hebben..."
+    },
+    {
+     "titel": "Verdachte in onderzoek naar vervoeren van cocaïne langer vast",
+     "url": "https://www.om.nl/actueel/nieuws/2026/11/06/verdachte-in-onderzoek-naar-vervoer-van-cocaine-langer-vast",
+     "datum": "2026-11-06",
+     "samenvatting": "Op 26 oktober 2026 werd een 48-jarige man in Maarssen aangehouden op verdenking van het vervoeren en in bezit hebben van cocaïne. De rechter-commissaris besloot op 29 oktober dat hij 14 dagen langer vast blijft zitten."
+    }
+   ],
+   "fout": null
+  },
+  {
+   "id": "UK-NCA",
+   "url": "https://www.nationalcrimeagency.gov.uk/news/news-listing?format=rss",
+   "status": "error",
+   "laatste_pubdate_gezien": null,
+   "n_in_window": 0,
+   "items": [],
+   "fout": "HTTP Error 404: Not Found"
+  },
+  {
+   "id": "FCA-NEWS",
+   "url": "https://www.fca.org.uk/news/rss.xml",
+   "status": "ok",
+   "laatste_pubdate_gezien": null,
+   "n_in_window": 0,
+   "items": [],
+   "fout": null
+  },
+  {
+   "id": "BAFIN-EN",
+   "url": "https://www.bafin.de/EN/service/rss/_function/rssnewsfeed.xml",
+   "status": "ok",
+   "laatste_pubdate_gezien": "2026-11-14",
+   "n_in_window": 14,
+   "items": [
+    {
+     "titel": "Calendar of Mark Branson - August 2026",
+     "url": "https://www.bafin.de/SharedDocs/Downloads/EN/Termine_SSM_P/2026/2608_calendar_ssm_branson_en.html",
+     "datum": "2026-11-14",
+     "samenvatting": "Member of the Supervisory Board of the SSM"
+    },
+    {
+     "titel": "Calendar of Nikolas Speer - August 2026",
+     "url": "https://www.bafin.de/SharedDocs/Downloads/EN/Termine_SSM_EDBA/2026/2608_calendar_ssm_speer_en.html",
+     "datum": "2026-11-14",
+     "samenvatting": "SSM Supervisory Board Alternate"
+    },
+    {
+     "titel": "antrag@raisinfestgeld(.)de and j.tarrant@raisinangebote(.)com: Bafin warns about emails using these addresses and highlights identity fraud",
+     "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_13_raisin_en.html",
+     "datum": "2026-11-13",
+     "samenvatting": "The financial supervisory authority Bafin warns about fixed-term offers sent from the email addresses antrag@raisinfestgeld(.)de and j.tarrant@raisinangebote(.)com. It is suspected that the unknown operators are conducting banking transactions without authorisation."
+    },
+    {
+     "titel": "Novaro Estates Treuunternehmen: evidence indicates no prospectus published",
+     "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Verbrauchermitteilung/Prospekte/2026/meldung_2026_11_12_novaro_estates_treuunternehmen_en.html",
+     "datum": "2026-11-12",
+     "samenvatting": "The Federal Financial Supervisory Authority (Bafin) has evidence indicating that Novaro Estates Treuunternehmen, based in Vaduz, Principality of Liechtenstein, is offering an investment product to the public in Germany. The product in question is a silent partnership which provides a share in the co"
+    },
+    {
+     "titel": "Deutsche Bank Aktiengesellschaft: Bafin imposes administrative fines",
+     "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Massnahmen/40c_neu_124_WpHG/meldung_2026_11_12_deutsche_bank_ag_en.html?cms_expanded=true",
+     "datum": "2026-11-12",
+     "samenvatting": "On 11 November 2026, the Federal Financial Supervisory Authority (Bafin) imposed administrative fines amounting to €8 million on Deutsche Bank Aktiengesellschaft. The company had contravened the German Securities Trading Act (WpHG). There were shortcomings in the migration of Postbank customers to t"
+    },
+    {
+     "titel": "marsh-ltd(.)com: Bafin warns consumers about website and suspected identity theft",
+     "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_03_marsh_ltd_com_en.html",
+     "datum": "2026-11-11",
+     "samenvatting": "The Federal Financial Supervisory Authority (Bafin) warns consumers about the services offered on the website marsh-ltd(.)com. Bafin has information that the website is being used to offer financial, investment and cryptoasset services without the required authorisation."
+    },
+    {
+     "titel": "goldberg-cap(.)com: Bafin warns consumers about website",
+     "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_10_30_goldberg_cap_com_en.html",
+     "datum": "2026-11-11",
+     "samenvatting": "The Federal Financial Supervisory Authority (Bafin) warns consumers about the services offered on the website goldberg-cap(.)com. According to information available to Bafin, this website is being used to offer financial and investment services without the required authorisation."
+    },
+    {
+     "titel": "kapitum(.)com: Bafin warns consumers about website",
+     "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_11_kapitum_com_en.html",
+     "datum": "2026-11-11",
+     "samenvatting": "The Federal Financial Supervisory Authority (Bafin) warns consumers about the services offered on the website kapitum(.)com. Bafin suspects the unknown operators, who refer to themselves as Kapitum Finance, of offering loans to consumers and thus of conducting banking business in Germany without the"
+    },
+    {
+     "titel": "lilac-holdings(.)com: Bafin warns consumers about website and suspected identity theft",
+     "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_11_lilac-holdings_en.html",
+     "datum": "2026-11-11",
+     "samenvatting": "The Federal Financial Supervisory Authority (Bafin) warns consumers about the services offered on the website lilac-holdings(.)com. Bafin has information that the website is being used to offer financial, investment and cryptoasset services without the required authorisation."
+    },
+    {
+     "titel": "Uniox Gold LLC: Bafin prohibits the public offering of physical gold",
+     "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Verbrauchermitteilung/weitere/2026/meldung_2026_11_10_uniox_gold_llc_en.html",
+     "datum": "2026-11-10",
+     "samenvatting": "On 3rd November 2026, the Federal Financial Supervisory Authority (Bafin) prohibited Uniox Gold LLC from offering physical gold. Specifically, this concerns the investment products ‘Gold Investment 2,000 EUR’, ‘Gold Investment 5,000 EUR’, ‘Gold Investment 10,000 EUR’ and ‘Gold Investment 20,000 EUR’"
+    },
+    {
+     "titel": "robertbeer(.)org: Bafin warns consumers about website and identity fraud",
+     "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_09_robertbeer_org_en.html",
+     "datum": "2026-11-10",
+     "samenvatting": "The Federal Financial Supervisory Authority (Bafin) warns consumers about the services offered on the website robertbeer(.)org. Bafin suspects the unknown operators of offering investment services without the required authorisation."
+    },
+    {
+     "titel": "Bafin warns consumers about services offered in WhatsApp group",
+     "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_10_rendite_code_j101_en.html",
+     "datum": "2026-11-10",
+     "samenvatting": "The Federal Financial Supervisory Authority (Bafin) warns consumers about the WhatsApp group “RenditeCode J101”. In this WhatsApp group, consumers are encouraged to trade in financial instruments. Bafin suspects the unknown operators of offering consumers banking business and/or financial services w"
+    },
+    {
+     "titel": "wt-workspace(.)io: Bafin warns consumers about website",
+     "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_09_wt-workspace_en.html",
+     "datum": "2026-11-09",
+     "samenvatting": "The Federal Financial Supervisory Authority (Bafin) warns consumers about the website wt-workspace(.)io. Bafin suspects the unknown operators of offering consumers financial, investment and cryptoasset services without the required authorisation."
+    },
+    {
+     "titel": "privaninvestment(.)com: Bafin warns about website",
+     "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_09_privaninvestment_com_en.html",
+     "datum": "2026-11-09",
+     "samenvatting": "The German Financial Supervisory Authority (Bafin) warns about offers on the website privaninvestment(.)com. It is suspected that the unknown operators are offering financial services and crypto-asset services without the required authorisation."
+    }
+   ],
+   "fout": null
+  },
+  {
+   "id": "OFSI-UK",
+   "url": "https://www.gov.uk/government/organisations/office-of-financial-sanctions-implementation.atom",
+   "status": "ok",
+   "laatste_pubdate_gezien": "2026-11-12",
+   "n_in_window": 1,
+   "items": [
+    {
+     "titel": "UK financial sanctions guidance",
+     "url": "https://www.gov.uk/guidance/uk-financial-sanctions-guidance",
+     "datum": "2026-11-12",
+     "samenvatting": "Guidance and webinars to help you understand how to comply with UK financial sanctions."
+    }
+   ],
+   "fout": null
+  },
+  {
+   "id": "GFI",
+   "url": "https://gfintegrity.org/feed/",
+   "status": "ok",
+   "laatste_pubdate_gezien": "2026-10-26",
+   "n_in_window": 0,
+   "items": [],
+   "fout": null
+  },
+  {
+   "id": "OCCRP",
+   "url": "https://www.occrp.org/en/feed",
+   "status": "ok",
+   "laatste_pubdate_gezien": "2026-11-13",
+   "n_in_window": 13,
+   "items": [
+    {
+     "titel": "Five Questions About the Future of Global Anticorruption Efforts in the Trump Era",
+     "url": "https://www.occrp.org/en/feature/five-questions-future-global-anticorruption-efforts-trump-era",
+     "datum": "2026-11-13",
+     "samenvatting": "Law Professor Kevin E. Davis, whose research has explored the ways that anti-corruption laws affect economic development, discusses the future of transnational anti-bribery enforcement after U.S. President Donald Trump's policies were rebuked in midterm elections."
+    },
+    {
+     "titel": "Buro Media Launches Database of Lukashenko’s Inner Circle",
+     "url": "https://www.occrp.org/en/news/buro-media-launches-database-of-lukashenkos-inner-circle",
+     "datum": "2026-11-13",
+     "samenvatting": "OCCRP’s Belarusian member center Buro Media has launched a database profiling 20 people close to Aleksandr Lukashenko, documenting their assets, business interests, connections, and privileges."
+    },
+    {
+     "titel": "US Prosecutors Ask Judge to Allow Bribery Evidence in South American Drug Trafficking Case",
+     "url": "https://www.occrp.org/en/news/us-prosecutors-ask-judge-to-allow-bribery-evidence-in-south-american-drug-trafficking-case",
+     "datum": "2026-11-13",
+     "samenvatting": "Ahead of a trial expected early next year, the U.S. Justice Department is asking a federal judge to admit intercepted messages and evidence of alleged payoffs made by Sebastián Marset to officials in Uruguay, Paraguay, Bolivia, and Venezuela."
+    },
+    {
+     "titel": "Kazakh Wealth Fund, Railway Chiefs Detained in Corruption Probe",
+     "url": "https://www.occrp.org/en/news/kazakh-wealth-fund-railway-chiefs-detained-in-corruption-probe",
+     "datum": "2026-11-12",
+     "samenvatting": "Authorities have not disclosed details of the alleged corruption offenses involving the leaders of Samruk-Kazyna and Kazakhstan Temir Zholy, who were detained alongside several other unnamed officials."
+    },
+    {
+     "titel": "More Than 1,300 Diplomatic Passports Missing in Vanuatu, Report Finds",
+     "url": "https://www.occrp.org/en/news/more-than-1300-diplomatic-passports-missing-in-vanuatu-report-finds",
+     "datum": "2026-11-12",
+     "samenvatting": "A parliamentary inquiry implicated top government officials in the improper issuance of the documents to foreign nationals."
+    },
+    {
+     "titel": "UK Arrests 349 in Nationwide Money Laundering Crackdown",
+     "url": "https://www.occrp.org/en/news/uk-arrests-349-in-nationwide-money-laundering-crackdown",
+     "datum": "2026-11-12",
+     "samenvatting": ""
+    },
+    {
+     "titel": "Bosnian Raids Smash Two Crime Rings, Net 15 Arrests",
+     "url": "https://www.occrp.org/en/news/bosnian-raids-smash-two-crime-rings-net-15-arrests",
+     "datum": "2026-11-11",
+     "samenvatting": ""
+    },
+    {
+     "titel": "Kyrgyz Government Sold Mountain Resort to NGO Tied to Sanctioned Russian Influence Effort",
+     "url": "https://www.occrp.org/en/investigation/kyrgyz-government-sold-mountain-resort-to-ngo-tied-to-sanctioned-russian-influence-effort",
+     "datum": "2026-11-11",
+     "samenvatting": "The luxurious Bars resort, seized from a slain underworld figure, was quietly sold to a little-known entity that received funding from ‘Evrazia,’ a Russian organization sanctioned for pro-Kremlin influence operations and alleged election interference."
+    },
+    {
+     "titel": "Interpol Crackdown on Migrant Smuggling Nets 262 Arrests",
+     "url": "https://www.occrp.org/en/news/interpol-crackdown-on-migrant-smuggling-nets-262-arrests",
+     "datum": "2026-11-10",
+     "samenvatting": ""
+    },
+    {
+     "titel": "From Politicians to Academics, Hundreds Around the Globe Interviewed and Featured in Notorious Russian Disinformation Campaign",
+     "url": "https://www.occrp.org/en/investigation/from-politicians-to-academics-hundreds-around-the-globe-interviewed-and-featured-in-notorious-russian-disinformation-campaign",
+     "datum": "2026-11-10",
+     "samenvatting": "Former American, French, and Spanish intelligence officers, nearly a dozen far-right German politicians, and academics from around the globe: These are some of the hundreds of personalities who have been interviewed and featured on websites associated with the “Doppelgänger” campaign."
+    },
+    {
+     "titel": "Ex-Belgrade Police Chief Denies Charges in 'Body in a Barrel' Case",
+     "url": "https://www.occrp.org/en/news/ex-belgrade-police-chief-denies-charges-in-body-in-a-barrel-case",
+     "datum": "2026-11-09",
+     "samenvatting": "Prosecutors dropped the most severe charges against Veselin Milić, who remains a top police official despite his alleged ties to the gruesome killing."
+    },
+    {
+     "titel": "High-Profile Smuggling Raids in Hungary Point to Former PM's Brother",
+     "url": "https://www.occrp.org/en/news/high-profile-smuggling-raids-in-hungary-point-to-former-pms-brother",
+     "datum": "2026-11-09",
+     "samenvatting": "Police arrested multiple suspects Monday in an alleged visa fraud operation, with local media and politicians quickly linking the sweep to Áron Orbán."
+    },
+    {
+     "titel": "Paraguayan President Impeached and Arrested Amid Financial Meltdown and Mass Protests",
+     "url": "https://www.occrp.org/en/news/paraguayan-president-impeached-and-arrested-amid-financial-meltdown-and-mass-protests",
+     "datum": "2026-11-07",
+     "samenvatting": "Former Paraguayan President Santiago Peña has been removed from office and arrested. Among other allegations, he is accused of trying to protect a digital bank he formerly held ownership in. Authorities this week ordered it into insolvency, leaving millions of citizens without access to their accoun"
+    }
+   ],
+   "fout": null
+  },
+  {
+   "id": "CORRECTIV",
+   "url": "https://correctiv.org/feed/",
+   "status": "ok",
+   "laatste_pubdate_gezien": "2026-11-13",
+   "n_in_window": 14,
+   "items": [
+    {
+     "titel": "Sondervermögen soll Frauenhäuser barrierefrei machen, doch viele könnten leer ausgehen",
+     "url": "https://correctiv.org/aktuelles/gesellschaft-2/2026/11/13/sondervermoegen-soll-frauenhaeuser-barrierefrei-machen-doch-viele-koennten-leer-ausgehen/",
+     "datum": "2026-11-13",
+     "samenvatting": "Ein Förderprogramm des Bundes über 150 Millionen Euro soll Frauenhäusern ermöglichen, barrierefrei zu werden. Doch die Förderbedingungen könnten selbstverwaltete Häuser benachteiligen. Frauenhausverbände und die Ex-Familienministerin Lisa Paus (Grüne) kritisieren die Vorgaben. The post Sondervermöge"
+    },
+    {
+     "titel": "Der Staat als privates Bankkonto",
+     "url": "https://correctiv.org/aktuelles/international/2026/11/10/der-staat-als-privates-bankkonto/",
+     "datum": "2026-11-10",
+     "samenvatting": "Wenn Politik und Milliardengeschäfte verschmelzen: Der Fall Andrej Babiš zeigt, wie ein Regierungschef wirtschaftliche Macht sichern und staatliche Subventionen zum eigenen Vorteil nutzen kann. Fünf Warnsignale zeigen, wie Kleptokratie entsteht – und warum das nicht nur Tschechien betrifft."
+    },
+    {
+     "titel": "Der Streit um „Remigration“ spaltet die AfD – mal wieder",
+     "url": "https://correctiv.org/aktuelles/afd/2026/11/13/der-streit-um-remigration-spaltet-die-afd-mal-wieder/",
+     "datum": "2026-11-13",
+     "samenvatting": "„Remigration ist menschlich“: Mit diesem Satz stellt sich ein AfD-Bundestagsabgeordneter hinter das Konzept des Rechtsextremisten Martin Sellner– und gegen die moderateren Stimmen in seiner Partei. Auch Parteichefin Alice Weidel hat in dem Streit bereits Position bezogen. The post Der Streit um „Rem"
+    },
+    {
+     "titel": "Zahl rechter Straftaten an Schulen steigt massiv an",
+     "url": "https://correctiv.org/aktuelles/bildung/2026/11/12/zahl-rechter-straftaten-an-schulen-steigt-massiv-an/",
+     "datum": "2026-11-12",
+     "samenvatting": "Innerhalb von zwei Jahren hat sich die Zahl der polizeilich registrierten Fälle laut einer CORRECTIV-Recherche um 80 Prozent erhöht. Erfasst wird aber nur die Spitze des Eisberges."
+    },
+    {
+     "titel": "VW-Aufsichtsrat berät in Sondersitzung über Döllners Trump-Auftritt",
+     "url": "https://correctiv.org/aktuelles/wirtschaft/2026/11/11/vw-aufsichtsrat-beraet-in-sondersitzung-ueber-doellners-trump-auftritt/",
+     "datum": "2026-11-11",
+     "samenvatting": "Der Konflikt um den Auftritt von Audi-Chef Döllner an der Seite von US-Präsident Donald Trump ist nicht ausgestanden. Am Freitag berät der Aufsichtsrat in einer Sondersitzung darüber. The post VW-Aufsichtsrat berät in Sondersitzung über Döllners Trump-Auftritt appeared first on correctiv.org ."
+    },
+    {
+     "titel": "Spionagerisiko: Bundeswehr verbannt chinesische Drohnen",
+     "url": "https://correctiv.org/aktuelles/sicherheit-und-verteidigung/2026/11/11/spionagerisiko-bundeswehr-verbannt-chinesische-drohnen/",
+     "datum": "2026-11-11",
+     "samenvatting": "Die Bundeswehr will künftig keine chinesischen Drohnen mehr einsetzen. CORRECTIV hatte mehrfach über die Geräte berichtet und kürzlich bislang unbekannte Sicherheitslücken offengelegt."
+    },
+    {
+     "titel": "Martinsumzug: angeblicher Kita-Aushang stammt aus KI-Video",
+     "url": "https://correctiv.org/faktencheck/2026/11/11/martinsumzug-angeblicher-kita-aushang-stammt-aus-ki-video/",
+     "datum": "2026-11-11",
+     "samenvatting": "In einem vermeintlich echten Aushang schreibt eine Kita, der Martinsumzug werde in diesem Jahr in Lichterfest umbenannt. Online sorgt das für Aufregung und Hetze gegen Migrantinnen und Migranten. Doch die Szene wurde mit KI erstellt."
+    },
+    {
+     "titel": "„Dein Kampf ist an der Informationsfront“: Wie ein US-Amerikaner Fakes für Russland verbreitet",
+     "url": "https://correctiv.org/aktuelles/hybride-kriegsfuehrung/2026/11/11/dein-kampf-ist-an-der-informationsfront-wie-ein-us-amerikaner-fakes-fuer-russland-verbreitet/",
+     "datum": "2026-11-11",
+     "samenvatting": "Der US-Amerikaner John Mark Dougan gilt als Erfinder einer der effektivsten Desinformationskampagnen Russlands. Ein Hack seiner Systeme offenbart nun seine Finanziers und wie umfangreich er für die Russen tätig war. Es zeigt auch: Offenbar befindet er sich im Konflikt mit seinen Auftraggebern."
+    },
+    {
+     "titel": "Methan: Der Aufschub strengerer Regeln ist vor allem ein Lobbyerfolg",
+     "url": "https://correctiv.org/aktuelles/klimawandel/2026/11/09/methan-der-aufschub-strengerer-regeln-ist-vor-allem-ein-lobbyerfolg/",
+     "datum": "2026-11-09",
+     "samenvatting": "Methan ist einer der größten Treiber der Klimakrise. Dass die EU-Energieminister – darunter Katherina Reiche – strengere Regeln für den Ausstoß jetzt aufschieben wollen, zeigt die Macht der Öl- und Gaslobby."
+    },
+    {
+     "titel": "So haben wir den Pfannkuchen-Index erfunden",
+     "url": "https://correctiv.org/aktuelles/europa-aktuelles/2026/11/10/so-haben-wir-den-pfannkuchen-index-erfunden/",
+     "datum": "2026-11-09",
+     "samenvatting": "Der Pfannkuchen-Index von CORRECTIV macht die Erschwinglichkeit von vier Grundnahrungsmitteln europaweit vergleichbar. Hier lesen Sie seine Methodik. The post So haben wir den Pfannkuchen-Index erfunden appeared first on correctiv.org ."
+    },
+    {
+     "titel": "Gaza: Trumps „Friedensrat“ will sich mit Bundesregierung zu möglicher Polizeimission austauschen",
+     "url": "https://correctiv.org/aktuelles/politik-2/2026/11/06/gaza-trumps-friedensrat-will-sich-mit-bundesregierung-zu-moeglicher-polizeimission-austauschen/",
+     "datum": "2026-11-06",
+     "samenvatting": "US-Präsident Donald Trumps „Board of Peace“ will mit der Bundesregierung über eine mögliche Polizeimission im Gazastreifen sprechen. Eine Einladung aus den USA liegt nach CORRECTIV-Informationen seit Anfang November vor."
+    },
+    {
+     "titel": "Weltklimakonferenz setzt auf Elektrifizierung – Deutschland bremst gleichzeitig Ausbau von Solar und Wind",
+     "url": "https://correctiv.org/aktuelles/klimawandel/2026/11/09/weltklimakonferenz-setzt-auf-elektrifizierung-deutschland-bremst-gleichzeitig-ausbau-von-solar-und-wind/",
+     "datum": "2026-11-09",
+     "samenvatting": "Während die Weltklimakonferenz im Zeichen der Elektrifizierung steht, bremst die Bundesregierung den Ausbau erneuerbarer Energien. Parallel zur COP streiten die Fraktionen über das Erneuerbare Energien Gesetz."
+    },
+    {
+     "titel": "CORRECTIVs Pfannkuchen-Index: Das Rezept",
+     "url": "https://correctiv.org/aktuelles/europa-aktuelles/2026/11/10/correctivs-pfannkuchen-index-das-rezept/",
+     "datum": "2026-11-09",
+     "samenvatting": "Wie viele Pfannkuchen kann ich mir leisten? Das beantwortet der Pfannkuchen-Index, unser interaktives Tool zu Lebensmittelpreisen in Europa. Er basiert auf diesem Rezept. The post CORRECTIVs Pfannkuchen-Index: Das Rezept appeared first on correctiv.org ."
+    },
+    {
+     "titel": "Der Pfannkuchen-Index",
+     "url": "https://correctiv.org/aktuelles/europa-aktuelles/2026/11/10/der-pfannkuchen-index/",
+     "datum": "2026-11-09",
+     "samenvatting": "Milch, Mehl, Eier: Wichtige Grundnahrungsmittel sind in Europa teuer geworden. Wie viele Pfannkuchen können Sie sich noch leisten? Unser neues Tool zeigt es. The post Der Pfannkuchen-Index appeared first on correctiv.org ."
+    }
+   ],
+   "fout": null
+  },
+  {
+   "id": "ICIJ",
+   "url": "https://www.icij.org/feed/",
+   "status": "ok",
+   "laatste_pubdate_gezien": "2026-11-13",
+   "n_in_window": 1,
+   "items": [
+    {
+     "titel": "With the new shift in the U.S. Congress, time is running out on bills targeting drug patents",
+     "url": "https://www.icij.org/investigations/cancer-calculus/with-the-new-shift-in-the-u-s-congress-time-is-running-out-on-bills-targeting-drug-patents/",
+     "datum": "2026-11-13",
+     "samenvatting": "Supporters say the measures would bring cheaper medicines to the market sooner, but business groups are pushing back."
+    }
+   ],
+   "fout": null
+  },
+  {
+   "id": "BELLINGCAT",
+   "url": "https://www.bellingcat.com/feed/",
+   "status": "ok",
+   "laatste_pubdate_gezien": "2026-11-05",
+   "n_in_window": 0,
+   "items": [],
+   "fout": null
+  },
+  {
+   "id": "EIA-INTL",
+   "url": "https://eia-international.org/feed/",
+   "status": "error",
+   "laatste_pubdate_gezien": null,
+   "n_in_window": 0,
+   "items": [],
+   "fout": "HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "RUSI-CFCS",
+   "url": "https://www.rusi.org/rss/latest-publications.xml",
+   "status": "ok",
+   "laatste_pubdate_gezien": "2026-11-13",
+   "n_in_window": 7,
+   "items": [
+    {
+     "titel": "Episode 6: The Shops That Don’t Add Up",
+     "url": "https://www.rusi.org/podcasts/suspicious-transaction-report/episode-6-shops-dont-add",
+     "datum": "2026-11-13",
+     "samenvatting": "Why some of Britain’s strangest-looking businesses survive – and what they reveal about tax evasion, money laundering and weak enforcement."
+    },
+    {
+     "titel": "Maritime Jurisdiction and Undersea Security in Europe",
+     "url": "https://www.rusi.org/explore-our-research/publications/rusi-newsbrief/maritime-jurisdiction-and-undersea-security-europe",
+     "datum": "2026-11-12",
+     "samenvatting": "Baltic Sea cable incidents show that protecting Europe’s undersea infrastructure depends as much on evidence, jurisdiction and legal cooperation as on maritime surveillance."
+    },
+    {
+     "titel": "Israel's Arab Parties After the Election: Unprecedented Representation",
+     "url": "https://www.rusi.org/explore-our-research/publications/commentary/israels-arab-parties-after-election-unprecedented-representation",
+     "datum": "2026-11-12",
+     "samenvatting": "Israel’s Arab parties won a record 19 Knesset seats and helped Gadi Eisenkot secure the mandate, but converting that into policy influence will be harder."
+    },
+    {
+     "titel": "The Double-Edged Sword: AI in Cybersecurity Offense and Defence",
+     "url": "https://www.rusi.org/news-and-comment/video-commentary/double-edged-sword-ai-cybersecurity-offense-and-defence",
+     "datum": "2026-11-10",
+     "samenvatting": "How are AI tools used by cyber attackers and defensive security teams?"
+    },
+    {
+     "titel": "Why an ‘Article 5-Style Guarantee’ for Ukraine Makes Little Sense",
+     "url": "https://www.rusi.org/explore-our-research/publications/commentary/why-article-5-style-guarantee-ukraine-makes-little-sense",
+     "datum": "2026-11-10",
+     "samenvatting": "Ukraine should ditch the idea and focus on getting its partners to commit to a structured programme of long-term support for its armed forces."
+    },
+    {
+     "titel": "Israel’s Foreign Funding Inquiry is Not Evidence of a Stolen Election",
+     "url": "https://www.rusi.org/explore-our-research/publications/commentary/israels-foreign-funding-inquiry-not-evidence-stolen-election",
+     "datum": "2026-11-09",
+     "samenvatting": "The incumbent appears to be using a national security foreign-funding inquiry to discredit 19 Arab-held seats and perhaps disrupt formation of a replacement government."
+    },
+    {
+     "titel": "Why Rasputitsa Shapes Operational and Strategic Considerations in Ukraine",
+     "url": "https://www.rusi.org/explore-our-research/publications/commentary/why-rasputitsa-shapes-operational-and-strategic-considerations-ukraine",
+     "datum": "2026-11-06",
+     "samenvatting": "As autumn sets in, Ukraine's rasputitsa mud season will constrain Russian manoeuvre on the battlefield and strain the railways supplying Moscow's forces in occupied territory."
+    }
+   ],
+   "fout": null
+  },
+  {
+   "id": "CHAINALYSIS",
+   "url": "https://www.chainalysis.com/blog/feed/",
+   "status": "ok",
+   "laatste_pubdate_gezien": "2026-11-13",
+   "n_in_window": 4,
+   "items": [
+    {
+     "titel": "FinCEN Bars U.S. Institutions From Moving Funds for MEXC Global",
+     "url": "https://www.chainalysis.com/blog/fincen-mexc-global-november-2026/",
+     "datum": "2026-11-13",
+     "samenvatting": "Summary Under Operation Economic Outcast, the Financial Crimes Enforcement Network (FinCEN) issued an order blocking U.S. financial institutions from sending… The post FinCEN Bars U.S. Institutions From Moving Funds for MEXC Global appeared first on Chainalysis ."
+    },
+    {
+     "titel": "The Shadow Market Behind China’s AI Model Distillation Boom",
+     "url": "https://www.chainalysis.com/blog/chinese-ai-proxy-services/",
+     "datum": "2026-11-10",
+     "samenvatting": "Summary A shadow market is helping Chinese users sidestep U.S. AI export controls. Proxy services provide access to restricted frontier… The post The Shadow Market Behind China’s AI Model Distillation Boom appeared first on Chainalysis ."
+    },
+    {
+     "titel": "Sanctioned Canadian Crypto OTCs Served Iran and Drug Cartels",
+     "url": "https://www.chainalysis.com/blog/ofac-canadian-otcs/",
+     "datum": "2026-11-09",
+     "samenvatting": "Summary A group of Canadian OTCs have helped move millions for Iranian illicit financial networks: On Friday, OFAC designated eight… The post Sanctioned Canadian Crypto OTCs Served Iran and Drug Cartels appeared first on Chainalysis ."
+    },
+    {
+     "titel": "Western Europe’s $2 Trillion Crypto Economy Holds Firm",
+     "url": "https://www.chainalysis.com/blog/western-europe-crypto-adoption-2026/",
+     "datum": "2026-11-09",
+     "samenvatting": "Summary Western Europe’s $2.08 trillion crypto economy held firm despite a global downturn. The region grew 1.2% between July 2025… The post Western Europe’s $2 Trillion Crypto Economy Holds Firm appeared first on Chainalysis ."
+    }
+   ],
+   "fout": null
+  },
+  {
+   "id": "ELLIPTIC",
+   "url": "https://www.elliptic.co/blog/rss.xml",
+   "status": "error",
+   "laatste_pubdate_gezien": null,
+   "n_in_window": 0,
+   "items": [],
+   "fout": "HTTP Error 404: Not Found"
+  },
+  {
+   "id": "GI-TOC",
+   "url": "https://globalinitiative.net/feed/",
+   "status": "ok",
+   "laatste_pubdate_gezien": "2026-11-13",
+   "n_in_window": 7,
+   "items": [
+    {
+     "titel": "Illicit markets and their intersection with conflict in the central Sahel",
+     "url": "https://globalinitiative.net/analysis/the-business-of-war-illicit-economies-sahel/",
+     "datum": "2026-11-13",
+     "samenvatting": "The post Illicit markets and their intersection with conflict in the central Sahel appeared first on Global Initiative ."
+    },
+    {
+     "titel": "Human smuggling and trafficking in North Africa and the Sahel – 2026",
+     "url": "https://globalinitiative.net/analysis/human-smuggling-and-trafficking-in-north-africa-and-the-sahel-2026/",
+     "datum": "2026-11-12",
+     "samenvatting": "The post Human smuggling and trafficking in North Africa and the Sahel – 2026 appeared first on Global Initiative ."
+    },
+    {
+     "titel": "Illicit gold and financial flows in Guyana and Suriname",
+     "url": "https://globalinitiative.net/analysis/illicit-gold-guyana-suriname/",
+     "datum": "2026-11-11",
+     "samenvatting": "The post Illicit gold and financial flows in Guyana and Suriname appeared first on Global Initiative ."
+    },
+    {
+     "titel": "A window for reform? Rethinking the UNTOC review mechanism after COP13",
+     "url": "https://globalinitiative.net/analysis/a-window-for-reform-rethinking-the-untoc-review-mechanism-after-cop13/",
+     "datum": "2026-11-11",
+     "samenvatting": "The post A window for reform? Rethinking the UNTOC review mechanism after COP13 appeared first on Global Initiative ."
+    },
+    {
+     "titel": "Who will protect the upcoming elections from criminal networks?",
+     "url": "https://globalinitiative.net/analysis/who-will-protect-the-upcoming-elections-from-criminal-networks/",
+     "datum": "2026-11-10",
+     "samenvatting": "The post Who will protect the upcoming elections from criminal networks? appeared first on Global Initiative ."
+    },
+    {
+     "titel": "Calling for collaborative proposals to counter organized crime in the Mekong",
+     "url": "https://globalinitiative.net/announcements/calling-innovative-proposals-to-combat-organized-crime-in-the-mekong/",
+     "datum": "2026-11-09",
+     "samenvatting": "The post Calling for collaborative proposals to counter organized crime in the Mekong appeared first on Global Initiative ."
+    },
+    {
+     "titel": "Gold at a crossroads",
+     "url": "https://globalinitiative.net/analysis/illicit-gold-global-markets/",
+     "datum": "2026-11-09",
+     "samenvatting": "The post Gold at a crossroads appeared first on Global Initiative ."
+    }
+   ],
+   "fout": null
+  },
+  {
+   "id": "INSIGHTCRIME",
+   "url": "https://insightcrime.org/feed/",
+   "status": "ok",
+   "laatste_pubdate_gezien": "2026-11-13",
+   "n_in_window": 5,
+   "items": [
+    {
+     "titel": "Oficina de Envigado",
+     "url": "https://insightcrime.org/colombia-organized-crime-news/oficina-de-envigado-profile/",
+     "datum": "2026-11-13",
+     "samenvatting": "Oficina de Envigado The Oficina de Envigado has evolved from Pablo Escobar's debt collection agency to a complex criminal actor in Medellín. The post Oficina de Envigado appeared first on InSight Crime ."
+    },
+    {
+     "titel": "The Criminal Organization Lurking Beneath Paraguay’s Bank Collapse | The InSight Take",
+     "url": "https://insightcrime.org/news/criminal-organization-beneath-paraguays-bank-collapse-insight-take/",
+     "datum": "2026-11-12",
+     "samenvatting": "The Criminal Organization Lurking Beneath Paraguay’s Bank Collapse | The InSight Take Paraguay faces political turmoil after Ueno Bank’s collapse and the arrest of its former president, exposing decades of criminal ties within government and the financial sector. The post The Criminal Organization L"
+    },
+    {
+     "titel": "Mayors, Police, and Prosecutors in Crosshairs as Chile’s Criminal Groups Expand",
+     "url": "https://insightcrime.org/news/crime-chile-criminal-groups-threaten-officials/",
+     "datum": "2026-11-11",
+     "samenvatting": "Mayors, Police, and Prosecutors in Crosshairs as Chile’s Criminal Groups Expand A wave of threats and killings against politicians and police officers in Chile underscores how organized crime is increasingly targeting officials, creating an early challenge for President José Antonio Kast’s security "
+    },
+    {
+     "titel": "Tusi Isn’t What You Think It Is",
+     "url": "https://insightcrime.org/news/tusi-isnt-what-you-think-it-is/",
+     "datum": "2026-11-09",
+     "samenvatting": "Tusi Isn’t What You Think It Is Users don’t really know what tusi is, because its ingredients depend on who is making it and what drugs they have access to. The post Tusi Isn’t What You Think It Is appeared first on InSight Crime ."
+    },
+    {
+     "titel": "Paraguay",
+     "url": "https://insightcrime.org/paraguay-organized-crime-news/paraguay/",
+     "datum": "2026-11-06",
+     "samenvatting": "Paraguay Paraguay has enjoyed relative stability following its transition to democracy in the early 1990s. However, the nation is the region's largest producer of marijuana and traffics more illegal cigarettes than any country in the Western Hemisphere. Organized crime in Paraguay benefits from ramp"
+    }
+   ],
+   "fout": null
+  },
+  {
+   "id": "TAXJUSTICE",
+   "url": "https://taxjustice.net/feed/",
+   "status": "ok",
+   "laatste_pubdate_gezien": "2026-11-05",
+   "n_in_window": 0,
+   "items": [],
+   "fout": null
+  }
+ ]
+}
