@@ -1,12 +1,12 @@
 {
  "week": "2026-W51",
- "gegenereerd_op": "2026-12-14T07:06:38Z",
+ "gegenereerd_op": "2026-12-20T20:38:15Z",
  "venster_dagen": 9,
- "cutoff": "2026-12-05",
+ "cutoff": "2026-12-11",
  "n_feeds": 26,
  "n_ok": 18,
  "n_error": 7,
- "n_items_totaal": 84,
+ "n_items_totaal": 126,
  "bronnen": [
   {
    "id": "EUROPOL-NEWS",
@@ -48,44 +48,56 @@
    "id": "EBA-NEWS",
    "url": "https://www.eba.europa.eu/news-press/news/rss.xml",
    "status": "ok",
-   "laatste_pubdate_gezien": "2026-12-09",
-   "n_in_window": 6,
+   "laatste_pubdate_gezien": "2026-12-18",
+   "n_in_window": 8,
    "items": [
     {
-     "titel": "New EU-wide repository brings together financial education initiatives from national financial authorities",
-     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/new-eu-wide-repository-brings-together-financial-education-initiatives-national-financial",
-     "datum": "2026-12-09",
-     "samenvatting": "The three European Supervisory Authorities (EBA, EIOPA, and ESMA) published a repository bringing together 354 financial education initiatives carried out by national financial supervisory authorities across the EU and EEA. The repository provides a unique overview on the approaches taken by authori"
+     "titel": "The EBA delivers simpler, smarter and more proportionate reporting requirements",
+     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-delivers-simpler-smarter-and-more-proportionate-reporting-requirements",
+     "datum": "2026-12-18",
+     "samenvatting": "The European Banking Authority (EBA) today published its final proposals to revise and simplify the Implementing Technical Standards (ITS) on supervisory reporting. The proposals deliver a 53% net reduction in reporting data points, alongside lower reporting frequencies, increased proportionality an"
     },
     {
-     "titel": "The EBA finds current regulatory framework effective in managing residual credit losses",
-     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-current-regulatory-framework-effective-managing-residual-credit-losses",
-     "datum": "2026-12-09",
-     "samenvatting": "The European Banking Authority (EBA) today published its report on residual credit losses in Central Securities Depositories (CSDs), concluding that the current regulatory framework is effective in managing residual credit exposures arising from securities settlement activities."
+     "titel": "The EBA proposes targeted simplifications to EU remuneration rules",
+     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplifications-eu-remuneration-rules",
+     "datum": "2026-12-17",
+     "samenvatting": "The European Banking Authority (EBA) today published its final Report on simplification in the area of remuneration, which it has submitted to the European Commission. The Report sets out measures to reduce regulatory complexity and compliance costs for institutions while keeping remuneration practi"
     },
     {
-     "titel": "The EBA updates consumer factsheet on key tips for consumers when choosing online banking services",
-     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-updates-consumer-factsheet-key-tips-consumers-when-choosing-online-banking-services",
-     "datum": "2026-12-08",
-     "samenvatting": "The European Banking Authority (EBA) today published an updated factsheet to help consumers make safer and more informed choices when choosing online banking services. As more financial products and services are offered online, consumers are increasingly exposed to digital marketing, fraud attempts "
+     "titel": "The EBA finds evidence that environmental and social factors affect credit risk, but supports using supervisory tools rather than introducing specific capital requirements at this stage",
+     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-evidence-environmental-and-social-factors-affect-credit-risk-supports-using-supervisory",
+     "datum": "2026-12-17",
+     "samenvatting": "The European Banking Authority (EBA) today published a report assessing the impact of environmental and social factors on banks’ credit risk. The analysis finds that these factors are most clearly associated with banks' internal credit ratings, with some evidence of effects on estimated probabilitie"
     },
     {
-     "titel": "​The EBA proposes simplifying regulatory notification requirements for competent authorities",
-     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-simplifying-regulatory-notification-requirements-competent-authorities",
-     "datum": "2026-12-08",
-     "samenvatting": "​The European Banking Authority (EBA) has published today an Opinion to the European Commission, proposing the removal of a number of regulatory notification requirements across EU financial legislation. As part of broader EU simplification efforts, the proposal aims to reduce the administrative bur"
+     "titel": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+     "datum": "2026-12-16",
+     "samenvatting": "The three European Supervisory Authorities (ESAs) today published their annual list of critical ICT third-party service providers (CTPPs) as required by the Digital Operational Resilience Act (DORA)."
     },
     {
-     "titel": "The EBA publishes roadmap for the delivery of its mandates under the revised Bank Recovery and Resolution Directive (BRRD3)",
-     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-roadmap-delivery-its-mandates-under-revised-bank-recovery-and-resolution-directive",
-     "datum": "2026-12-07",
-     "samenvatting": "The European Banking Authority (EBA) today published its roadmap for delivering its mandates under the revised Bank Recovery and Resolution Directive (BRRD3), part of the Crisis Management and Deposit Insurance (CMDI) package. The roadmap sets out what the EBA will deliver and when, including its ne"
+     "titel": "The EBA proposes targeted enhancements to strengthen the efficiency of EU authorities’ cooperation and public action",
+     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-enhancements-strengthen-efficiency-eu-authorities-cooperation-and-public",
+     "datum": "2026-12-16",
+     "samenvatting": "As part of its simplification and efficiency programme, the European Banking Authority (EBA) today published a review of cooperation between microprudential, macroprudential and resolution authorities, together with targeted non-bureaucratic proposals to enhance it. This would support a more holisti"
     },
     {
-     "titel": "The EBA consults on Guidelines on supervisory and resolution data requests",
-     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-guidelines-supervisory-and-resolution-data-requests",
-     "datum": "2026-12-07",
-     "samenvatting": "As part of its simplification and efficiency programme, the EBA today launched its consultation on draft Guidelines on making and designing data requests aimed at improving coordination and reducing duplication in data requests by supervisory and resolution authorities. The draft Guidelines set out "
+     "titel": "The EBA consults on amendments to RTS expanding the scope of the methodology for estimating P2R and CBR in MREL setting",
+     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-amendments-rts-expanding-scope-methodology-estimating-p2r-and-cbr-mrel-setting",
+     "datum": "2026-12-15",
+     "samenvatting": "The European Banking Authority (EBA) today launched a public consultation on amendments to the draft Regulatory Technical Standards (RTS) on the methodology for estimating the Pillar 2 requirement (P2R) and the combined buffer requirement (CBR) for setting the minimum requirement for own funds and e"
+    },
+    {
+     "titel": "​The EBA completes the initial validation of ISDA SIMM and publishes key regulatory products on initial margin authorisation",
+     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-completes-initial-validation-isda-simm-and-publishes-key-regulatory-products-initial-margin",
+     "datum": "2026-12-14",
+     "samenvatting": "​The European Banking Authority (EBA) has today published its first decision on the validation of the International Swaps and Derivatives Association (ISDA) Standard Initial Margin Model (SIMM), alongside final draft Regulatory Technical Standards (RTS) and Guidelines on initial margin model authori"
+    },
+    {
+     "titel": "The EBA confirms that existing mappings apply to credit ratings excluding government support",
+     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-confirms-existing-mappings-apply-credit-ratings-excluding-government-support",
+     "datum": "2026-12-14",
+     "samenvatting": "The European Banking Authority (EBA) today published a statement confirming that credit ratings excluding implicit government support, used for exposures to institutions, may be assigned to credit quality steps using the existing mappings. The statement gives institutions clarity ahead of the end of"
     }
    ],
    "fout": null
@@ -94,25 +106,43 @@
    "id": "ECB-NEWS",
    "url": "https://www.ecb.europa.eu/rss/press.html",
    "status": "ok",
-   "laatste_pubdate_gezien": "2026-12-10",
-   "n_in_window": 3,
+   "laatste_pubdate_gezien": "2026-12-18",
+   "n_in_window": 6,
    "items": [
     {
-     "titel": "Frank Elderson: Interview with Milano Finanza",
-     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-     "datum": "2026-12-10",
+     "titel": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+     "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+     "datum": "2026-12-18",
      "samenvatting": ""
     },
     {
-     "titel": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-     "datum": "2026-12-09",
+     "titel": "ECB wage tracker at 2.7% in 2027",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+     "datum": "2026-12-18",
      "samenvatting": ""
     },
     {
-     "titel": "Philip R. Lane: Interview with Le Monde",
-     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-     "datum": "2026-12-08",
+     "titel": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+     "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+     "datum": "2026-12-17",
+     "samenvatting": ""
+    },
+    {
+     "titel": "Monetary policy decisions",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+     "datum": "2026-12-17",
+     "samenvatting": ""
+    },
+    {
+     "titel": "ECB selects design for new euro banknotes",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+     "datum": "2026-12-14",
+     "samenvatting": ""
+    },
+    {
+     "titel": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+     "datum": "2026-12-14",
      "samenvatting": ""
     }
    ],
@@ -131,20 +161,20 @@
    "id": "RIJKSOVERHEID-FIN",
    "url": "https://www.rijksoverheid.nl/api/rss?query=%7B%22filters%22%3A%5B%7B%22field%22%3A%22content_type%22%2C%22values%22%3A%5B%22pro%3AnewsDocument%22%5D%2C%22type%22%3A%22all%22%7D%2C%7B%22field%22%3A%22ministry%22%2C%22values%22%3A%5B%22Ministerie%20van%20Financi%C3%ABn%22%5D%2C%22type%22%3A%22all%22%7D%5D%2C%22resultSearchTerm%22%3A%22%22%7D",
    "status": "ok",
-   "laatste_pubdate_gezien": "2026-12-10",
+   "laatste_pubdate_gezien": "2026-12-16",
    "n_in_window": 2,
    "items": [
     {
-     "titel": "Per 2030 suikerbelasting op eten en drinken",
-     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/10/per-2030-suikerbelasting-op-eten-en-drinken",
-     "datum": "2026-12-10",
-     "samenvatting": "Het kabinet wil per 1 januari 2030 een suikerbelasting voor eten invoeren, zodat ongezonde producten minder aantrekkelijk worden. Voorstel is de belasting te laten gelden voor voorverpakte producten die meer dan 13% suiker bevatten. Als een..."
+     "titel": "Atradius Dutch State Business wint de aanbesteding van de Nederlandse exportkredietverzekering",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/atradius-dutch-state-business-wint-de-aanbesteding-van-de-nederlandse-exportkredietverzekering",
+     "datum": "2026-12-16",
+     "samenvatting": "De uitvoering van de Nederlandse exportkredietverzekering (ekv) is definitief gegund aan Atradius Dutch State Business (ADSB), waarmee de samenwerking met hen wordt voortgezet. Dit maakt de staatssecretaris van Financiën, Eelco Eerenberg, samen..."
     },
     {
-     "titel": "Dubbele belasting thuisbatterijen te voorkomen vanaf 2027",
-     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/07/dubbele-belasting-thuisbatterijen-te-voorkomen-vanaf-2027",
-     "datum": "2026-12-07",
-     "samenvatting": "Vanaf 1 januari 2027 kunnen energieleveranciers dubbele energiebelasting bij huishoudens met een thuisbatterij voorkomen. Hiervoor moeten energieleveranciers aantonen dat opgeslagen elektriciteit wordt teruggeleverd aan het net. Het kabinet wil..."
+     "titel": "Belangrijkste belastingwijzigingen 2027",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/belangrijkste-belastingwijzigingen-2027",
+     "datum": "2026-12-16",
+     "samenvatting": "Per 1 januari wijzigen verschillende belastingen. De wijzigingen volgen uit eerder aangenomen wetsvoorstellen en het pakket Belastingplan 2027, dat op 15 december is aangenomen door de Eerste Kamer. Precies weten wat in uw persoonlijke situatie..."
     }
    ],
    "fout": null
@@ -153,26 +183,68 @@
    "id": "RIJKSOVERHEID-JenV",
    "url": "https://www.rijksoverheid.nl/api/rss?query=%7B%22filters%22%3A%5B%7B%22field%22%3A%22content_type%22%2C%22values%22%3A%5B%22pro%3AnewsDocument%22%5D%2C%22type%22%3A%22all%22%7D%2C%7B%22field%22%3A%22ministry%22%2C%22values%22%3A%5B%22Ministerie%20van%20Justitie%20en%20Veiligheid%22%5D%2C%22type%22%3A%22all%22%7D%5D%2C%22resultSearchTerm%22%3A%22%22%7D",
    "status": "ok",
-   "laatste_pubdate_gezien": "2026-12-11",
-   "n_in_window": 3,
+   "laatste_pubdate_gezien": "2026-12-18",
+   "n_in_window": 10,
    "items": [
+    {
+     "titel": "Meer plek voor tbs-patiënten bij psychiatrische kliniek Veldzicht",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/meer-plek-voor-tbs-patienten-bij-psychiatrische-kliniek-veldzicht",
+     "datum": "2026-12-18",
+     "samenvatting": "Kliniek Veldzicht, Centrum voor Transculturele Psychiatrie, krijgt per 1 januari 2027 extra plekken voor tbs-patiënten. Een deel van de plekken die voorheen beschikbaar was voor asielzoekers met ernstige psychiatrische problematiek wordt vanaf dan..."
+    },
+    {
+     "titel": "Benoeming hoofdofficier van het Landelijk Parket",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/benoeming-hoofdofficier-van-het-landelijk-parket",
+     "datum": "2026-12-18",
+     "samenvatting": "J.A.C. (Jeroen) van Berkel wordt benoemd tot hoofdofficier van justitie van het Landelijk Parket. De ministerraad heeft op voorstel van minister Van Weel van Justitie en Veiligheid ingestemd met de benoeming van mr. Van Berkel. De benoeming gaat..."
+    },
+    {
+     "titel": "Benoemingen bij Gemeenschappelijk Hof van Justitie",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/benoemingen-bij-gemeenschappelijk-hof-van-justitie",
+     "datum": "2026-12-18",
+     "samenvatting": "De rijksministerraad heeft op voorstel van staatssecretaris Van Bruggen van Justitie en Veiligheid ingestemd met enkele voordrachten voor benoeming bij het Gemeenschappelijk Hof van Justitie. Het betreft de benoeming van 3 plaatsvervangende leden..."
+    },
+    {
+     "titel": "Gerichter arbeidsmigratiebeleid: vakkrachten aantrekken, aangescherpte regels voor kennismigratie",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/gerichter-arbeidsmigratiebeleid-vakkrachten-aantrekken-aangescherpte-regels-voor-kennismigratie",
+     "datum": "2026-12-18",
+     "samenvatting": "Het kabinet start een pilot voor de werving van vakkrachten van buiten de Europese Unie. De pilot is bedoeld voor specifieke tekorten in cruciale sectoren, zoals technisch personeel voor de energietransitie. De pilot duurt naar verwachting 3 jaar...."
+    },
+    {
+     "titel": "Kabinet faciliteert extra inzet politie in Ter Apel",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/kabinet-faciliteert-extra-inzet-politie-in-ter-apel",
+     "datum": "2026-12-17",
+     "samenvatting": "Het kabinet geeft invulling aan de ambitie uit het coalitieakkoord om extra politiecapaciteit te organiseren voor gemeenten met een aanmeldcentrum. Minister Bart van den Brink van Asiel en Migratie zal deze capaciteit structureel faciliteren via..."
+    },
+    {
+     "titel": "Nieuwe wetten Justitie en Veiligheid per 1 januari 2027",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/nieuwe-wetten-justitie-en-veiligheid-per-1-januari-2027",
+     "datum": "2026-12-17",
+     "samenvatting": "Met ingang van 1 januari 2027 worden meerdere wetten van kracht die het werkgebied van Justitie en Veiligheid raken. Wat er precies verandert, staat hieronder."
+    },
+    {
+     "titel": "Minister Van den Brink past Nederlandse wetgeving aan voor meer terugkeer",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/minister-van-den-brink-past-nederlandse-wetgeving-aan-voor-meer-terugkeer",
+     "datum": "2026-12-17",
+     "samenvatting": "Op 16 oktober 2026 is de Terugkeerverordening in werking getreden. Daarmee wordt de terugkeer van bijvoorbeeld afgewezen asielzoekers sneller, effectiever en doeltreffender. De Terugkeerverordening breidt de terugkeermogelijkheden uit en biedt de..."
+    },
+    {
+     "titel": "Verdeelbesluiten genomen voor tweede cyclus Spreidingswet",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/verdeelbesluiten-genomen-voor-tweede-cyclus-spreidingswet",
+     "datum": "2026-12-16",
+     "samenvatting": "De minister van Asiel en Migratie, Bart van den Brink, heeft vandaag de nieuwe verdeelbesluiten vastgesteld en bekendgemaakt. Gemeenten weten nu welke opgave zij toebedeeld hebben gekregen voor de opvang van asielzoekers in het kader van de..."
+    },
+    {
+     "titel": "De asielinstroom van week 50 bedroeg ongeveer 810",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/14/de-asielinstroom-van-week-50-bedroeg-ongeveer-810",
+     "datum": "2026-12-14",
+     "samenvatting": "De asielinstroom van week 50, bestaande uit eerste asielaanvragen, herhaalde asielaanvragen, hervestiging, herplaatsing en nareizigers, bedroeg circa 810. De totale asielinstroom is als volgt onderverdeeld: * 560 eerste aanvragen, * 180..."
+    },
     {
      "titel": "Onderhandelingsresultaat CAO sector Rechterlijke Macht",
      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/onderhandelingsresultaat-cao-sector-rechterlijke-macht",
      "datum": "2026-12-11",
      "samenvatting": "Na constructieve gesprekken hebben de Nederlandse Vereniging voor Rechtspraak en de staatssecretaris Van Bruggen van Justitie en Veiligheid een onderhandelingsresultaat bereikt over een nieuwe CAO voor de Rechterlijke Macht. Er zijn afspraken..."
-    },
-    {
-     "titel": "Kabinet wil eergerelateerd geweld zwaarder bestraffen",
-     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/08/kabinet-wil-eergerelateerd-geweld-zwaarder-bestraffen",
-     "datum": "2026-12-08",
-     "samenvatting": "Er komt een wettelijke strafverzwaringsgrond voor ernstige geweldsmisdrijven die met een eermotief worden gepleegd. Daarmee wil het kabinet krachtiger optreden tegen eergerelateerd geweld en een duidelijke norm stellen. In Nederland wordt..."
-    },
-    {
-     "titel": "De asielinstroom van week 49 bedroeg ongeveer 730",
-     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/07/de-asielinstroom-van-week-49-bedroeg-ongeveer-730",
-     "datum": "2026-12-07",
-     "samenvatting": "De asielinstroom van week 49, bestaande uit eerste asielaanvragen, herhaalde asielaanvragen, hervestiging, herplaatsing en nareizigers, bedroeg circa 730."
     }
    ],
    "fout": null
@@ -181,9 +253,111 @@
    "id": "OM-NL",
    "url": "https://www.om.nl/api/rss?query=%7B%22filters%22%3A%5B%7B%22field%22%3A%22content_type%22%2C%22values%22%3A%5B%22pro%3AnewsDocument%22%5D%2C%22type%22%3A%22all%22%7D%5D%2C%22resultSearchTerm%22%3A%22%22%7D",
    "status": "ok",
-   "laatste_pubdate_gezien": "2026-12-11",
-   "n_in_window": 12,
+   "laatste_pubdate_gezien": "2026-12-18",
+   "n_in_window": 19,
    "items": [
+    {
+     "titel": "OM Amsterdam naar Aruba en VS afgereisd in onderzoek naar Natalee Holloway",
+     "url": "https://www.om.nl/actueel/nieuws/2026/12/18/om-amsterdam-naar-aruba-en-vs-afgereisd-in-onderzoek-naar-natalee-holloway",
+     "datum": "2026-12-18",
+     "samenvatting": "Medio maart van dit jaar heeft de moeder van Natalee Holloway, Beth Holloway, bij het Amsterdamse Openbaar Ministerie aangifte van moord en/of doodslag gedaan tegen Joran van der Sloot. Aangezien het delict doodslag reeds is verjaard op Aruba, is..."
+    },
+    {
+     "titel": "TBS geëist tegen man die mottenballen in kinderhoek bibliotheek legde",
+     "url": "https://www.om.nl/actueel/nieuws/2026/12/18/tbs-geeist-tegen-man-die-mottenballen-in-kinderhoek-bibliotheek-legde",
+     "datum": "2026-12-18",
+     "samenvatting": "Vandaag stond een 51-jarige man uit Amsterdam voor de rechter. Hij wordt ervan verdacht mottenballen in de kinderboekenhoek van een bibliotheek te hebben neergelegd. Mottenballen lijken qua uiterlijk op snoepjes. Op basis van onderzoek blijken de..."
+    },
+    {
+     "titel": "OM legt Rotterdammer flinke boete op voor bezit verboden vuurwerk",
+     "url": "https://www.om.nl/actueel/nieuws/2026/12/18/om-legt-rotterdammer-flinke-boete-op-voor-bezit-verboden-vuurwerk",
+     "datum": "2026-12-18",
+     "samenvatting": "Het Openbaar Ministerie heeft een geldboete van 600 euro opgelegd aan een 54-jarige man uit Rotterdam voor het bezit van verboden vuurwerk. In de schuur van zijn buren werd illegaal vuurwerk aangetroffen, waaronder zware vuurpijlen, zware single..."
+    },
+    {
+     "titel": "Mr. J.A.C. (Jeroen) van Berkel benoemd tot hoofdofficier van justitie van het Landelijk Parket",
+     "url": "https://www.om.nl/actueel/nieuws/2026/12/18/mr.-j.a.c.-jeroen-van-berkel-benoemd-tot-hoofdofficier-van-justitie-van-het-landelijk-parket",
+     "datum": "2026-12-18",
+     "samenvatting": "Van Berkel start per 1 maart 2027 als hoofdofficier van justitie bij het Landelijk Parket. Hij volgt daarmee de heer Lucas op die eerder dit jaar liet weten eind 2026 te stoppen als hoofdofficier van het Landelijk Parket."
+    },
+    {
+     "titel": "Man verdacht van aanranding en verkrachting Sittard langer vast",
+     "url": "https://www.om.nl/actueel/nieuws/2026/12/18/man-verdacht-van-aanranding-en-verkrachting-sittard-langer-vast",
+     "datum": "2026-12-18",
+     "samenvatting": "De Raadkamer van de rechtbank Limburg heeft de voorlopige hechtenis van een 68-jarige man uit Sittard verlengd. De man is op woensdag 2 december aangehouden op verdenking van aanranding. Op vordering van het Openbaar Ministerie Limburg (OM) is de..."
+    },
+    {
+     "titel": "Onderzoek Rijksrecherche naar fataal incident Den Helder afgerond",
+     "url": "https://www.om.nl/actueel/nieuws/2026/12/18/onderzoek-rijksrecherche-naar-fataal-incident-den-helder-afgerond",
+     "datum": "2026-12-18",
+     "samenvatting": "In mei van dit jaar is een man in Den Helder overleden, kort na een incident op 11 mei waarbij de politie betrokken was. Onder leiding van het Openbaar Ministerie Noord-Holland (OM) heeft de Rijksrecherche het handelen van twee betrokken..."
+    },
+    {
+     "titel": "VAE leveren voortvluchtige uit Almere uit",
+     "url": "https://www.om.nl/actueel/nieuws/2026/12/18/vae-leveren-voortvluchtige-uit-almere-uit",
+     "datum": "2026-12-18",
+     "samenvatting": "Een 42-jarige vrouw uit Almere is donderdag 17 december uitgeleverd door de Verenigde Arabische Emiraten (VAE). De vrouw moet in Nederland nog een celstraf uitzitten vanwege onder meer oplichting, valsheid in geschrifte en witwassen. Tijdens de..."
+    },
+    {
+     "titel": "Vrouw ontsnapt ternauwernood aan verkrachting in Eindhoven; cel en tbs geëist",
+     "url": "https://www.om.nl/actueel/nieuws/2026/12/17/vrouw-ontsnapt-ternauwernood-aan-verkrachting-cel-en-tbs-geeist",
+     "datum": "2026-12-17",
+     "samenvatting": "In de vroege ochtend van zondag 23 november 2025 loopt een 22-jarige vrouw na een avondje stappen in Eindhoven via het centrum richting het station om naar huis te gaan. Onderweg wordt ze lastig gevallen door een man die haar in de buurt van het..."
+    },
+    {
+     "titel": "Poging doodslag op vier agenten en vuurwapenbezit: OM eist 11 jaar cel tegen 30-jarige man uit Maastricht",
+     "url": "https://www.om.nl/actueel/nieuws/2026/12/17/poging-doodslag-op-vier-agenten-en-vuurwapenbezit-om-eist-11-jaar-cel-tegen-30-jarige-man-uit-maastricht",
+     "datum": "2026-12-17",
+     "samenvatting": "Op 27 maart 2025 in de vroege ochtend heeft de politie de intentie een 30-jarige verdachte uit Maastricht aan te houden op verzoek van de Duitse autoriteiten. Als de politie, voorafgaand aan die aanhouding, de woning van de man probeert te..."
+    },
+    {
+     "titel": "Boete van 125.000 euro wegens frauduleus dividendstrippen",
+     "url": "https://www.om.nl/actueel/nieuws/2026/12/17/boete-van-125.000-euro-wegens-frauduleus-dividendstrippen",
+     "datum": "2026-12-17",
+     "samenvatting": "Het Openbaar Ministerie (OM) legt aan een Nederlands bedrijf uit Amsterdam een strafbeschikking op in de vorm van een geldboete van 125.000 euro vanwege het opzettelijk onjuist doen van aangifte vennootschapsbelasting over 2018."
+    },
+    {
+     "titel": "Verdachte (17) dodelijk steekincident Dordrecht langer vast",
+     "url": "https://www.om.nl/actueel/nieuws/2026/12/17/verdachte-17-dodelijk-steekincident-dordrecht-langer-vast",
+     "datum": "2026-12-17",
+     "samenvatting": "De 17-jarige jongen uit Papendrecht die ervan wordt verdacht dat hij een minderjarig slachtoffer heeft doodgestoken op een school in Dordrecht afgelopen maandag, blijft twee weken langer in voorarrest. Dat heeft de rechter-commissaris donderdag 17..."
+    },
+    {
+     "titel": "Strafbeschikking van 125.000 euro na dodelijk arbeidsongeval in Oosterhout",
+     "url": "https://www.om.nl/actueel/nieuws/2026/12/17/strafbeschikking-van-125.000-euro-na-dodelijk-arbeidsongeval-in-oosterhout",
+     "datum": "2026-12-17",
+     "samenvatting": "Het Openbaar Ministerie (OM) legt een strafbeschikking op in de vorm van een geldboete van 125.000 euro aan Van de Beeten Oosterhout B.V., een grondstoffen- en recyclingbedrijf. De strafbeschikking volgt op een strafrechtelijk onderzoek naar een..."
+    },
+    {
+     "titel": "Veroordeelde rijinstructeur Rhenen opnieuw aangehouden",
+     "url": "https://www.om.nl/actueel/nieuws/2026/12/16/veroordeelde-rijinstructeur-rhenen-opnieuw-aangehouden",
+     "datum": "2026-12-16",
+     "samenvatting": "Een 63-jarige rijinstructeur uit Rhenen is op 16 december opnieuw aangehouden op verdenking van zedenfeiten. De man werd afgelopen november veroordeeld tot 3 jaar celstraf voor het verkrachten en aanranden van zijn leerlingen. Nadat deze zaak in..."
+    },
+    {
+     "titel": "Verdachten van betrokkenheid bij moord op Nederlandse student in Spanje voor de rechter: OM eist celstraffen tot 18 jaar",
+     "url": "https://www.om.nl/actueel/nieuws/2026/12/15/verdachten-van-betrokkenheid-bij-moord-op-nederlandse-student-in-spanje-voor-de-rechter-om-eist-celstraffen-tot-18-jaar",
+     "datum": "2026-12-15",
+     "samenvatting": "In het onderzoek naar de moord op een Nederlandse student in het Spaanse Fuengirola in 2024 heeft het Openbaar Ministerie (OM) dinsdag bij de rechtbank in Amsterdam gevangenisstraffen tot 18 jaar geëist tegen vier personen. Zij staan terecht voor..."
+    },
+    {
+     "titel": "Openbaar Ministerie legt geldboetes en ontneming op na onderzoek naar mensenhandel",
+     "url": "https://www.om.nl/actueel/nieuws/2026/12/15/openbaar-ministerie-legt-geldboetes-en-ontneming-op-na-onderzoek-naar-mensenhandel",
+     "datum": "2026-12-15",
+     "samenvatting": "Het Openbaar Ministerie (OM) heeft een strafrechtelijk onderzoek naar een pluimveebedrijf, de directeur en een opzichter afgedaan met strafbeschikkingen. Het onderzoek richtte zich onder meer op mensenhandel in de vorm van arbeidsuitbuiting van..."
+    },
+    {
+     "titel": "Powercaps: voorarrest twee hoofdverdachten handel designerdrugs verlengd",
+     "url": "https://www.om.nl/actueel/nieuws/2026/12/14/powercaps-voorarrest-twee-hoofdverdachten-handel-designerdrugs-verlengd",
+     "datum": "2026-12-14",
+     "samenvatting": "Vandaag was de eerste pro forma-zitting in de rechtszaak tegen Powercaps. Het Openbaar Ministerie (OM) verwijt een 35-jarige man en een 33-jarige vrouw de handel in designerdrugs en illegale geneesmiddelen en het witwassen van de opbrengsten..."
+    },
+    {
+     "titel": "Zes jaar cel geëist tegen verdachten van grootste goudroof ooit in Nederland",
+     "url": "https://www.om.nl/actueel/nieuws/2026/12/14/zes-jaar-cel-geeist-tegen-verdachten-van-grootste-goudroof-ooit-in-nederland",
+     "datum": "2026-12-14",
+     "samenvatting": "Het Openbaar Ministerie eist zes jaar cel tegen een 46-jarige en een 45-jarige verdachte van ‘de Rotterdamse goudroof’. De mannen zouden, verspreid over vier dagen rond de jaarwisseling van 2018/2019, op klaarlichte dag ruim 1300 kilo goud hebben..."
+    },
     {
      "titel": "Celstraf geëist voor afbijten oor tijdens voetbalwedstrijd",
      "url": "https://www.om.nl/actueel/nieuws/2026/12/11/celstraf-geeist-voor-afbijten-oor-tijdens-voetbalwedstrijd",
@@ -195,66 +369,6 @@
      "url": "https://www.om.nl/actueel/nieuws/2026/12/11/boete-van-350-euro-voor-racistische-opmerkingen-richting-oranjespelers",
      "datum": "2026-12-11",
      "samenvatting": "Het OM heeft onderzoek gedaan naar de online racistische en beledigende reacties tegen spelers Justin Kluivert, Quinten Timber en Crysencio Summerville nadat zij hun penalty hadden gemist in de wedstrijd tegen Marokko op 30 juni 2026, waarna..."
-    },
-    {
-     "titel": "Openbaar Ministerie eist gevangenisstraffen tot negen jaar wegens georganiseerde cryptodiefstallen met meerdere miljoenen schade",
-     "url": "https://www.om.nl/actueel/nieuws/2026/12/10/openbaar-ministerie-eist-gevangenisstraffen-tot-negen-jaar-wegens-georganiseerde-cryptodiefstallen-met-meerdere-miljoenen-schade",
-     "datum": "2026-12-10",
-     "samenvatting": "De officier van justitie heeft vandaag gevangenisstraffen geëist tegen vijf verdachten in een onderzoek naar een criminele organisatie die er haar werk van had gemaakt mensen hun crypto (en geld) afhandig te maken. Twee leiders, een 25-jarige man..."
-    },
-    {
-     "titel": "Jaar cel en langdurig rijverbod geëist voor doodrijden 79-jarige Rijnsburgse in Schijndel",
-     "url": "https://www.om.nl/actueel/nieuws/2026/12/10/jaar-cel-en-langdurig-rijverbod-geeist-voor-doodrijden-79-jarige-rijnsburgse-in-schijndel",
-     "datum": "2026-12-10",
-     "samenvatting": "Als een 79-jarige vrouw uit Rijnsburg laat op de avond van 6 juli 2025 nog even voor het slapen gaan haar hondje uitlaat op de donkere Landingsweg in Schijndel, wordt ze aangereden door een auto. De bestuurder van het voertuig reed volgens het..."
-    },
-    {
-     "titel": "Gevangenisstraffen geëist voor verspreiden IS-propaganda",
-     "url": "https://www.om.nl/actueel/nieuws/2026/12/10/gevangenisstraffen-geeist-voor-verspreiden-is-propaganda",
-     "datum": "2026-12-10",
-     "samenvatting": "Het Openbaar Ministerie heeft woensdag 9 december deels voorwaardelijke gevangenisstraffen en taakstraffen geëist tegen drie verdachten die op social media extremistisch gedachtegoed van Islamitische Staat verspreidden. Ze plaatsten en herplaatsen..."
-    },
-    {
-     "titel": "OM eist celstraffen in onderzoek naar cryptocommunicatiedienst EncroChat",
-     "url": "https://www.om.nl/actueel/nieuws/2026/12/09/om-eist-celstraffen-in-onderzoek-naar-cryptocommunicatiedienst-encrochat",
-     "datum": "2026-12-09",
-     "samenvatting": "Het Openbaar Ministerie (OM) heeft woensdag voor de rechtbank Rotterdam een celstraf van 3,5 jaar geëist tegen een 67-jarige man en 2 jaar cel tegen een 46-jarige man, beide uit Eindhoven. De mannen staan terecht in de omvangrijke strafzaak over..."
-    },
-    {
-     "titel": "‘Bizarre en intimiderende handelswijze’: OM eist gevangenisstraf en tbs met voorwaarden voor onder meer stalken en bedreigen ex-partner",
-     "url": "https://www.om.nl/actueel/nieuws/2026/12/09/bizarre-en-intimiderende-handelswijze-om-eist-gevangenisstraf-en-tbs-met-voorwaarden-voor-onder-meer-stalken-en-bedreigen-ex-partner",
-     "datum": "2026-12-09",
-     "samenvatting": "“In deze zaak gaat het om een verdachte die het niet heeft kunnen verkroppen dat zijn ex-partner de keuze maakte om niet langer met hem verder te gaan. Vanaf het moment dat er een einde kwam aan de relatie heeft de verdachte zijn gedachten en..."
-    },
-    {
-     "titel": "Celstraf en tbs geëist tegen Veldhovenaar die partner doodsloeg met hamer",
-     "url": "https://www.om.nl/actueel/nieuws/2026/12/09/celstraf-en-tbs-geeist-tegen-veldhovenaar-die-partner-doodsloeg-met-hamer",
-     "datum": "2026-12-09",
-     "samenvatting": "Het is vrijdag 8 augustus 2025 als een 35-jarige Veldhovenaar in zijn woonplaats het politiebureau binnenstapt en tegen een agent zegt dat hij zichzelf komt aangeven. Als hem gevraagd wordt waarom, is zijn antwoord kort: “Mijn vrouw is dood”. In..."
-    },
-    {
-     "titel": "Nieuwe aanhoudingen in onderzoek naar stemfraude Gorinchem",
-     "url": "https://www.om.nl/actueel/nieuws/2026/12/09/nieuwe-aanhoudingen-in-onderzoek-naar-stemfraude",
-     "datum": "2026-12-09",
-     "samenvatting": "De politie heeft woensdag 9 december drie verdachten aangehouden in het onderzoek naar stemfraude in Gorinchem. Het gaat om drie mannen van 26, 41 en 54 jaar, alle drie uit Gorinchem."
-    },
-    {
-     "titel": "Man (21 jaar) licht 47 slachtoffers op voor ruim een ton via bankhelpdeskfraude: OM eist 5 jaar",
-     "url": "https://www.om.nl/actueel/nieuws/2026/12/08/man-21-jaar-licht-47-slachtoffers-op-voor-ruim-een-ton-via-bankhelpdeskfraude-om-eist-5-jaar",
-     "datum": "2026-12-08",
-     "samenvatting": "In de rechtbank Amsterdam staat deze week op een driedaagse zitting een 21- jarige man terecht voor het medeplegen van bankhelpdeskfraude bij 47 ouderen tussen 2023 en 2025. De verdachte belde zijn slachtoffers op en deed zich hierbij voor als..."
-    },
-    {
-     "titel": "Celstraffen tot 5 jaar geëist tegen verdachten van ontvoering en gedwongen prostitutie van minderjarig meisje",
-     "url": "https://www.om.nl/actueel/nieuws/2026/12/08/celstraffen-tot-5-jaar-geeist-tegen-verdachten-van-ontvoering-en-gedwongen-prostitutie-van-minderjarig-meisje",
-     "datum": "2026-12-08",
-     "samenvatting": "Na een alerte melding houdt de politie op 20 mei 2025 in Eindhoven drie personen uit Oost-Europa aan. Later wordt nog een persoon aangehouden. Het viertal wordt ervan verdacht dat zij een minderjarig meisje uit Bulgarije hebben ontvoerd en in de..."
-    },
-    {
-     "titel": "Man aangehouden in zaak schietincident Lijnden",
-     "url": "https://www.om.nl/actueel/nieuws/2026/12/07/man-aangehouden-in-zaak-schietincident-lijnden",
-     "datum": "2026-12-07",
-     "samenvatting": "Op woensdag 2 december werd een 23-jarige man uit Bonn (Duitsland) aangehouden op Rotterdam Airport door de Koninklijke Marechaussee. Hij stond gesignaleerd omdat hij wordt verdacht betrokken te zijn bij een schietincident aan de Madridstraat in..."
     }
    ],
    "fout": null
@@ -290,14 +404,20 @@
    "id": "OFSI-UK",
    "url": "https://www.gov.uk/government/organisations/office-of-financial-sanctions-implementation.atom",
    "status": "ok",
-   "laatste_pubdate_gezien": "2026-12-08",
-   "n_in_window": 1,
+   "laatste_pubdate_gezien": "2026-12-16",
+   "n_in_window": 2,
    "items": [
     {
-     "titel": "Notice: Imposition of Monetary Penalty - Russell School Trust",
-     "url": "https://www.gov.uk/government/publications/imposition-of-monetary-penalty-russell-school-trust",
-     "datum": "2026-12-08",
-     "samenvatting": "Imposition of Monetary Penalty - Russell School Trust"
+     "titel": "Statutory guidance: Libya sanctions: guidance",
+     "url": "https://www.gov.uk/government/publications/libya-sanctions-guidance",
+     "datum": "2026-12-16",
+     "samenvatting": "Statutory guidance for the Libya sanctions regime, plus a summary of its purposes, scope and prohibitions."
+    },
+    {
+     "titel": "Guidance: Financial sanctions general guidance",
+     "url": "https://www.gov.uk/government/publications/financial-sanctions-general-guidance",
+     "datum": "2026-12-15",
+     "samenvatting": "General guidance for UK financial sanctions"
     }
    ],
    "fout": null
@@ -315,14 +435,134 @@
    "id": "OCCRP",
    "url": "https://www.occrp.org/en/feed",
    "status": "ok",
-   "laatste_pubdate_gezien": "2026-12-11",
-   "n_in_window": 18,
+   "laatste_pubdate_gezien": "2026-12-18",
+   "n_in_window": 24,
    "items": [
+    {
+     "titel": "Council of Europe Flags Weak Oversight in Georgia’s Surrogacy Boom",
+     "url": "https://www.occrp.org/en/news/council-of-europe-flags-weak-oversight-in-georgias-surrogacy-boom",
+     "datum": "2026-12-18",
+     "samenvatting": "Days after Georgia moved to ban surrogacy, a Council of Europe report details unchecked agencies, coercive contracts and a lack of criminal-record checks for intended parents."
+    },
+    {
+     "titel": "Belgium Seizes Up to 6,500 Artworks in Forgery Probe",
+     "url": "https://www.occrp.org/en/news/belgium-seizes-up-to-6500-artworks-in-forgery-probe",
+     "datum": "2026-12-18",
+     "samenvatting": "Experts examining a Picasso exhibition in northwestern France found that nearly every piece they inspected was fake, prompting raids in Belgium that uncovered thousands of artworks and blank certificates of authenticity."
+    },
+    {
+     "titel": "French Prosecutors Seek Four-Year Suspended Sentence for Vincent Bolloré in Bribery Trial",
+     "url": "https://www.occrp.org/en/news/french-prosecutors-seek-four-year-suspended-sentence-for-vincent-bollore-in-bribery-trial",
+     "datum": "2026-12-18",
+     "samenvatting": "Tried in Paris 13 years after a judicial investigation opened, Bolloré and two former executives faced allegations tied to electoral campaign services and a favorable port concession in Togo, plus related breach-of-trust allegations in Guinea."
+    },
+    {
+     "titel": "These Russian Pilots Bomb Ukraine — and Post Selfies From the Cockpit",
+     "url": "https://www.occrp.org/en/investigation/these-russian-pilots-bomb-ukraine-and-post-selfies-from-the-cockpit",
+     "datum": "2026-12-18",
+     "samenvatting": "Two Russian bomber pilots have become popular online influencers, posting videos from their bombing runs and even selling merchandise. But despite taking care to hide their real identities, they left some clues — including a cat video from the cockpit — that helped journalists track them down."
+    },
+    {
+     "titel": "Brussels Bans Kyrgyzstan’s Entire Crypto Sector in Major Crackdown on Russian Sanctions Evasion",
+     "url": "https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion",
+     "datum": "2026-12-18",
+     "samenvatting": "For the first time, the EU has blacklisted an entire country’s crypto sector as well as major banks, Russian oil tankers and a Kazakh payment firm linked to a Russian businessman."
+    },
+    {
+     "titel": "Germany Sentences Darknet Drug Market Operator to 9 Years",
+     "url": "https://www.occrp.org/en/news/germany-sentences-darknet-drug-market-operator-to-9-years",
+     "datum": "2026-12-17",
+     "samenvatting": "A single login without a masked IP address in 2022 helped investigators track down the man behind what prosecutors described as the world’s largest darknet drug marketplace."
+    },
+    {
+     "titel": "Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan",
+     "url": "https://www.occrp.org/en/investigation/pentagon-awarded-fuel-contract-to-businessman-implicated-in-alleged-fuel-bribery-scheme-in-kurdistan",
+     "datum": "2026-12-17",
+     "samenvatting": "The Pentagon awarded major contracts in Iraqi Kurdistan to a company cofounded and led by a businessman closely intertwined with the region’s ruling Barzani family. Reporters identified the businessman as a broker for millions of dollars of alleged bribes, which the U.S. Justice Department civil for"
+    },
+    {
+     "titel": "Report: Russia Recruited ‘Fake’ Election Observers",
+     "url": "https://www.occrp.org/en/news/report-russia-recruited-fake-election-observers",
+     "datum": "2026-12-17",
+     "samenvatting": ""
+    },
+    {
+     "titel": "Serbian Singer Jelena Karleuša Received $2.8M From State Company, Leaked Documents Show",
+     "url": "https://www.occrp.org/en/scoop/serbian-singer-jelena-karleusa-received-28m-from-state-company-leaked-documents-show",
+     "datum": "2026-12-17",
+     "samenvatting": "Serbian pop star Jelena Karleuša was once a vocal critic of her country’s former president, Aleksandar Vučić, who was voted out this October after 14 years in power. After Karleuša started publicly supporting the government in 2022, she began receiving millions in sponsorship and production deals fr"
+    },
+    {
+     "titel": "Accused South American Drug Kingpin Refuses All Pretrial Deals, Drawing Judge’s Warning",
+     "url": "https://www.occrp.org/en/news/accused-south-american-drug-kingpin-refuses-all-pretrial-deals-drawing-judges-warning",
+     "datum": "2026-12-16",
+     "samenvatting": "Less than a month before the scheduled start of trial, accused drug trafficker Sebastián Marset and prosecutors say they’re at an impasse. It signals a long, messy trial in January."
+    },
+    {
+     "titel": "Iraq Seizes 800 Tonnes of Fake Fertilizer Made of Soil, Gypsum and Tire Waste",
+     "url": "https://www.occrp.org/en/news/iraq-seizes-800-tonnes-of-fake-fertilizer-made-of-soil-gypsum-and-tire-waste",
+     "datum": "2026-12-16",
+     "samenvatting": "Roughly 800 tonnes of purported fertilizer seized from two unlicensed factories in northern Iraq earlier this month turned out to be little more than soil, gypsum, salt, industrial dyes and waste from vehicle tires—putting farmers who bought the fake product at risk of heavy losses."
+    },
+    {
+     "titel": "In This Mexican Community, Even God Is Displaced by Drones and Landmines",
+     "url": "https://www.occrp.org/en/feature/in-this-mexican-community-even-god-is-displaced-by-drones-and-landmines",
+     "datum": "2026-12-16",
+     "samenvatting": "As the villages of Apatzingán are torn apart by warring criminal groups, the priests and nuns who are the bedrock of these rural communities try to offer a last stubborn line of defense to terrified residents. But many once busy chapels now lie empty or destroyed."
+    },
+    {
+     "titel": "How A 'Shadow Fleet' Of Tankers Faked Their Location — and Moved Sanctioned Oil Products for Iran, Russia and Venezuela",
+     "url": "https://www.occrp.org/en/investigation/how-a-shadow-fleet-of-tankers-faked-their-location-and-moved-sanctioned-oil-for-iran-russia-and-venezuela",
+     "datum": "2026-12-16",
+     "samenvatting": "A groundbreaking new analysis of satellite and ship tracking data by the nonprofit environmental watchdog SkyTruth identified 245 commercial tankers that have been “spoofing” location data, obscuring what appear to be sanctioned cargoes."
+    },
+    {
+     "titel": "Stencils and Scams: Inside the Lucrative World of Banksy Knockoffs",
+     "url": "https://www.occrp.org/en/feature/cardboard-copies-and-phony-certificates-inside-the-lucrative-world-of-banksy-knockoffs",
+     "datum": "2026-12-16",
+     "samenvatting": "Using spray paint and stencils, the anonymous street artist Banksy has become one of the world’s most successful living artists — and also one of the easiest to copy."
+    },
+    {
+     "titel": "Cyprus Clears Russian Lobby Group of Swaying 2016 Sanctions Vote",
+     "url": "https://www.occrp.org/en/news/cyprus-clears-russian-lobby-group-of-swaying-2016-sanctions-vote",
+     "datum": "2026-12-15",
+     "samenvatting": "An anti-corruption investigation found no evidence linking a 15,000 euro donation or Russian lobbying to Cyprus’s 2016 parliamentary vote to lift Moscow sanctions, despite leaked emails and OCCRP reporting raising red flags."
+    },
+    {
+     "titel": "Croatian Economist, “Anti-Corruption Crusader” to Settle With US regulator",
+     "url": "https://www.occrp.org/en/news/croatian-economist-anti-corruption-crusader-to-settle-with-us-regulator",
+     "datum": "2026-12-15",
+     "samenvatting": "The Croatian anti-graft advocate agreed to settle SEC allegations that he raised more than $48 million through a “fraudulent scheme” at his New York hedge fund, after a federal indictment on fraud charges."
+    },
+    {
+     "titel": "Bosnian Police Arrest Eight in Drug, Arms Smuggling Raids Tied to Sky and Anom",
+     "url": "https://www.occrp.org/en/news/bosnian-police-arrest-eight-in-drug-arms-smuggling-raids-tied-to-sky-and-anom",
+     "datum": "2026-12-15",
+     "samenvatting": ""
+    },
+    {
+     "titel": "Killers, Kidnappers, and War Criminals: Inside the Mercenary Pipeline from Colombia to Sudan",
+     "url": "https://www.occrp.org/en/investigation/killers-kidnappers-and-war-criminals-inside-the-mercenary-pipeline-from-colombia-to-sudan",
+     "datum": "2026-12-15",
+     "samenvatting": "Leaked Somali travel records and Colombian judicial documents show how dozens of Colombian men with violent criminal records or facing prosecution for serious crimes — including for extrajudicial killings and other war crimes — ended up at a key staging post for mercenaries en route to fight in Suda"
+    },
+    {
+     "titel": "Romania Targets Cybercrime Group Behind 355 Million Euro in Extortion",
+     "url": "https://www.occrp.org/en/news/romania-targets-cybercrime-group-behind-355-million-euro-in-extortion",
+     "datum": "2026-12-14",
+     "samenvatting": ""
+    },
+    {
+     "titel": "Latvian Police Honor Investigator Behind Magnitsky, Money Laundering Probes",
+     "url": "https://www.occrp.org/en/news/latvian-police-honor-investigator-behind-magnitsky-money-laundering-probes",
+     "datum": "2026-12-14",
+     "samenvatting": "Vadim Kleiner received a Latvian State Police badge of merit for long-running money laundering investigations rooted in the Magnitsky fraud and OCCRP’s Proxy Platform reporting."
+    },
     {
      "titel": "Georgia Bans Surrogacy in Fast-Tracked Vote, Catching Clinics Off Guard",
      "url": "https://www.occrp.org/en/news/georgia-bans-surrogacy-in-fast-tracked-vote-catching-clinics-off-guard",
      "datum": "2026-12-11",
-     "samenvatting": "Lawmakers say the fast-tracked ban prevents trafficking and exploitation, but critics question the rushed vote and fertility specialists warn that stored embryos are now in limbo."
+     "samenvatting": "Officials say the fast-tracked law will curb trafficking and exploitation, but rights advocates and clinics warn the opaque crackdown leaves patients in limbo."
     },
     {
      "titel": "Spyware Company Founder Says Greek Intelligence Service Bought ‘Predator’ Software",
@@ -341,90 +581,6 @@
      "url": "https://www.occrp.org/en/feature/images-from-a-divided-moldova",
      "datum": "2026-12-11",
      "samenvatting": "Moldova is edging closer to EU membership, but its future remains uncertain in the face of mounting aggression from Russia and deep divisions among its own people. Photographer Will Baxter has made a dozen trips to the small Eastern European nation over the past four years to document how competing "
-    },
-    {
-     "titel": "Albania Probes Ex-Defense Minister, Arrests Husband Over Alleged Arms and NATO Kickbacks",
-     "url": "https://www.occrp.org/en/news/albania-probes-ex-defense-minister-arrests-husband-over-alleged-arms-and-nato-kickbacks",
-     "datum": "2026-12-10",
-     "samenvatting": "Prosecutors suspect state weapons deals and 2019 NATO tenders generated illicit cash in Albania, including funds routed through China and Hong Kong. The investigation led to a travel ban on the former minister and a freeze on eight of her husband’s assets."
-    },
-    {
-     "titel": "Bolivia Expels Brazilian Drug Lord After Armed Clinic Raid",
-     "url": "https://www.occrp.org/en/news/bolivia-expels-brazilian-drug-lord-after-armed-clinic-raid",
-     "datum": "2026-12-10",
-     "samenvatting": "A Brazilian court ordered the trafficker placed in a federal prison after the failed breakout attempt, which prompted a state of emergency across Bolivia’s security agencies. Bolivian police also arrested his lawyer on suspicion of money laundering."
-    },
-    {
-     "titel": "Alleged Fake Dubai Crown Prince Arraigned in Nigeria",
-     "url": "https://www.occrp.org/en/news/alleged-fake-dubai-crown-prince-arraigned-in-nigeria",
-     "datum": "2026-12-10",
-     "samenvatting": "Nzube Henry Ikeji and three other men faces charges of fraud and money laundering after a OCCRP documentary early this year confronted him with allegations of posing as Dubai's Crown Prince to defraud a Romanian woman of 3 million euros."
-    },
-    {
-     "titel": "A Latvia-Based Historian Denied Seeking Funding From a Sanctioned Russian Organization. Shortly After, He Applied For More.",
-     "url": "https://www.occrp.org/en/project/dear-compatriots/a-latvia-based-historian-told-reporters-he-didnt-seek-funding-from-a-sanctioned-russian-organization-shortly-after-he-applied-for-more",
-     "datum": "2026-12-10",
-     "samenvatting": "Less than a month after telling reporters he had not applied for research grants from the sanctioned Russian organization Pravfond, Russian-Israeli historian Valery Engel filed a new application with the organization seeking their help fighting his expulsion from Latvia, where he was deemed a threat"
-    },
-    {
-     "titel": "U.S. Regulator Files Civil Suit Against Kazakh Tycoon and His Firm for Alleged Fraud",
-     "url": "https://www.occrp.org/en/news/us-regulator-files-civil-suit-against-kazakh-tycoon-and-his-firm-for-alleged-fraud",
-     "datum": "2026-12-09",
-     "samenvatting": "The U.S. Securities and Exchange Commission alleges in a civil suit that Freedom Holding and its founder misled investors and concealed liabilities that have grown to nearly $4 billion. The company denies the allegations."
-    },
-    {
-     "titel": "Ukraine Reveals First Conviction in Major Energy Graft Case",
-     "url": "https://www.occrp.org/en/news/ukraine-reveals-first-conviction-in-major-energy-graft-case",
-     "datum": "2026-12-09",
-     "samenvatting": "A former executive of Ukraine’s state-owned nuclear power company Energoatom will avoid prison after pleading guilty and providing evidence against other suspects in a $100 million corruption case."
-    },
-    {
-     "titel": "Azerbaijani Opposition Leader Sentenced to 17 Years in Jail",
-     "url": "https://www.occrp.org/en/news/azerbaijani-opposition-leader-sentenced-to-17-years-in-jail",
-     "datum": "2026-12-09",
-     "samenvatting": "An Azerbaijani opposition leader, who criticized the country’s leadership accusing them of corruption and political repression, ended up in jail. He was accused of attempting to forcibly seize power."
-    },
-    {
-     "titel": "Alex Mutuku Acquitted",
-     "url": "https://www.occrp.org/en/news/alex-mutuku-acquitted",
-     "datum": "2026-12-09",
-     "samenvatting": ""
-    },
-    {
-     "titel": "Bank of America Dragged Into Case Against Alleged South American Drug Lord Marset",
-     "url": "https://www.occrp.org/en/news/bank-of-america-dragged-into-case-against-alleged-south-american-drug-lord-marset",
-     "datum": "2026-12-09",
-     "samenvatting": "The defense team for a Uruguayan accused drug trafficker seeks the expedited release of bank records from Bank of America, which acted as an intermediary on a transfer of alleged drug trafficking proceeds from Portugal to China."
-    },
-    {
-     "titel": "UK Recovers More Assets Allegedly Linked to $2.3 Billion Singapore Money Laundering Case",
-     "url": "https://www.occrp.org/en/news/uk-recovers-assets-singapore-money-laundering-case",
-     "datum": "2026-12-09",
-     "samenvatting": "Bank accounts and three London properties \"deemed to represent the proceeds of crime\" are latest assets U.K. has recovered in connection to Singapore's largest ever money laundering case."
-    },
-    {
-     "titel": "Files Reveal Offshore Firms Reselling Coal From Indonesian Conglomerate — And Bankrolling Luxury Spending",
-     "url": "https://www.occrp.org/en/investigation/files-reveal-offshore-firms-reselling-coal-from-indonesian-conglomerate-and-bankrolling-luxury-spending",
-     "datum": "2026-12-09",
-     "samenvatting": "Indonesia’s Jhonlin Group, owned by a key backer of President Prabowo Subianto, routed coal sales through intermediaries whose operations were managed by Jhonlin staff. Those firms resold the coal at higher prices, making as much as $390 million in gross profits that were booked offshore, potentiall"
-    },
-    {
-     "titel": "Ilan Shor Named 2026 Organized Crime and Corruption Person of the Year; Donald Trump Receives \"Special Recognition\"",
-     "url": "https://www.occrp.org/en/announcement/ilan-shor-named-2026-organized-crime-and-corruption-person-of-the-year-donald-trump-receives-special-recognition",
-     "datum": "2026-12-09",
-     "samenvatting": ""
-    },
-    {
-     "titel": "Spanish Jury Finds Man Guilty of Killing Police Informant",
-     "url": "https://www.occrp.org/en/news/spanish-jury-finds-man-guilty-of-killing-police-informant",
-     "datum": "2026-12-08",
-     "samenvatting": "A German national of Turkish origin faces a possible life sentence for the murder of a Serbian man who worked as a German police informant. His lawyer says the jury failed to establish whether his client was present when the victim was killed."
-    },
-    {
-     "titel": "Sanctioned Zimbabwean Tycoon’s Wife Bought 22 Dubai Apartments Months Before the US Sanctioned Her Too",
-     "url": "https://www.occrp.org/en/news/sanctioned-zimbabwean-tycoons-wife-bought-22-dubai-apartments-months-before-the-us-sanctioned-her-too",
-     "datum": "2026-12-08",
-     "samenvatting": "Sandra Mpunga bought 22 Dubai rental apartments months before being sanctioned in 2022 by the U.S. due to her marriage to Kudakwashe Tagwirei, a well-connected Zimbabwean businessman. Tagwirei, who is also sanctioned, was recently appointed Zimbabwe’s investment minister."
     }
    ],
    "fout": null
@@ -433,9 +589,105 @@
    "id": "CORRECTIV",
    "url": "https://correctiv.org/feed/",
    "status": "ok",
-   "laatste_pubdate_gezien": "2026-12-11",
-   "n_in_window": 14,
+   "laatste_pubdate_gezien": "2026-12-19",
+   "n_in_window": 19,
    "items": [
+    {
+     "titel": "Kein Großbrand im Europapark: Tiktok-Beitrag führt in die Irre",
+     "url": "https://correctiv.org/faktencheck/2026/12/18/europapark-rust-kein-grossbrand-tiktok-beitrag-fuehrt-in-die-irre/",
+     "datum": "2026-12-18",
+     "samenvatting": "Verschiedene Videoaufnahmen sollen einen Großbrand im Europapark in Rust zeigen. Doch die Aufnahmen von Bränden stammen aus anderen Freizeitparks."
+    },
+    {
+     "titel": "Antragsflut vor Jahreswechsel: Bedürftige hoffen auf Pflegegrad vor Regel-Verschärfung",
+     "url": "https://correctiv.org/aktuelles/gesundheit/pflege/2026/12/18/antragsflut-vor-jahreswechsel-beduerftige-hoffen-auf-pflegegrad-vor-regel-verschaerfung/",
+     "datum": "2026-12-18",
+     "samenvatting": "Die Zahl der Pflegeanträge ist im November massiv gestiegen: deutlich mehr Menschen wünschen sich ein Gutachten, um Pflege zu erhalten. CORRECTIV liegen die November-Zahlen vor, Hintergrund ist wohl ein verschärftes Pflegegesetz. Verbände und Pflegerat sehen die Entwicklung kritisch. The post Antrag"
+    },
+    {
+     "titel": "Wenn Krankenhäuser für den „Benzo“-Rausch beklaut werden",
+     "url": "https://correctiv.org/aktuelles/gesundheit/2026/12/19/benzos-opiodie-krankenhauser-diebstahl/",
+     "datum": "2026-12-19",
+     "samenvatting": "Starke Beruhigungsmittel wie Benzodiazepine werden in Kliniken gebraucht – und verschwinden gelegentlich. Sie machen schnell abhängig und werden auf dem Schwarzmarkt als Drogen gehandelt. Eine Recherche über Diebstahl in der Gesundheitsbranche – und über Krankenhäuser, die zeigen, wie sich das verhi"
+    },
+    {
+     "titel": "Cartoon-Arena Dezember",
+     "url": "https://correctiv.org/aktuelles/afd/2026/12/18/cartoon-arena-dezember/",
+     "datum": "2026-12-18",
+     "samenvatting": "Friedrich Merz wollte das Ergebnis der AfD halbieren. Die Mission stockt offenbar. Welcher Cartoon dazu hat Ihnen am besten gefallen? Stimmen Sie ab."
+    },
+    {
+     "titel": "Sellners Verfassungsfeindlichkeit wird für die AfD in Magdeburg zum Problem",
+     "url": "https://correctiv.org/aktuelles/afd/2026/12/17/siegmund-sellner-remigration-institut-magdeburg/",
+     "datum": "2026-12-17",
+     "samenvatting": "Martin Sellner bringt sich als „Remigrations“-Berater für die erste AfD-Regierung in Sachsen-Anhalt ins Spiel. Siegmund hält sich alle Optionen offen, doch ein neuer Gerichtsbeschluss gegen Sellners „Institut“ bringt die Regierung in Erklärungsnot. The post Sellners Verfassungsfeindlichkeit wird für"
+    },
+    {
+     "titel": "Bundesregierung prüft Gesetzesänderung für härteren Kurs gegen Russlands Schattenflotte",
+     "url": "https://correctiv.org/aktuelles/hybride-kriegsfuehrung/2026/12/17/bundesregierung-prueft-gesetzesaenderung-fuer-haerteren-kurs-gegen-russlands-schattenflotte/",
+     "datum": "2026-12-17",
+     "samenvatting": "Die Bundesregierung arbeitet an einem härteren Kurs gegen Russlands Schattenflotte. Dazu gehören nach CORRECTIV-Informationen mögliche Strafrechtsverschärfungen und Beratungen im Nationalen Sicherheitsrat zu Einsatzmöglichkeiten. The post Bundesregierung prüft Gesetzesänderung für härteren Kurs gege"
+    },
+    {
+     "titel": "Gescheitertes Fregatten-Projekt: Damen-Werft verklagt Deutschland auf Milliardenbetrag",
+     "url": "https://correctiv.org/aktuelles/bundeswehr/2026/12/16/gescheitertes-fregatten-projekt-damen-werft-verklagt-deutschland-auf-milliardenbetrag/",
+     "datum": "2026-12-16",
+     "samenvatting": "Die Fregatte F126 ist der größte Flopp der Marinegeschichte. Der könnte nun ein teures Nachspiel haben. Die Bauwerft verklagt den Bund."
+    },
+    {
+     "titel": "Hoffnung für deutsche VW-Werke",
+     "url": "https://correctiv.org/aktuelles/wirtschaft/2026/12/16/hoffnung-fuer-deutsche-vw-werke/",
+     "datum": "2026-12-16",
+     "samenvatting": "Der VW-Vorstand rückt von der Schließung deutscher Werke ab. Im Gegenzug erhält Audi eine Fabrik in den USA."
+    },
+    {
+     "titel": "11.740 Menschen bitten den Papst um Antworten",
+     "url": "https://correctiv.org/in-eigener-sache/2026/12/16/11-740-menschen-bitten-den-papst-um-antworten/",
+     "datum": "2026-12-16",
+     "samenvatting": "Die CORRECTIV-Recherche „Akten des Missbrauchs“ hat gezeigt, dass im Vatikan ein umfassendes Archiv mit Informationen zu Missbrauchstätern existiert – und die Verantwortung für den Umgang mit Tätern vor allem auch in Rom liegt. Nachdem Papst Leo XIV. auf Fragen bisher nicht geantwortet hat, unterstü"
+    },
+    {
+     "titel": "„Remigration“ und Demokratie-Angriffe: Verfassungsschutz legt auf 682 Seiten gegen AfD nach",
+     "url": "https://correctiv.org/aktuelles/afd/2026/12/15/remigration-und-demokratie-angriffe-verfassungsschutz-legt-auf-682-seiten-gegen-afd-nach/",
+     "datum": "2026-12-15",
+     "samenvatting": "Auf hunderten Seiten will der Verfassungsschutz vor Gericht belegen, dass die gesamte AfD gesichert rechtsextremistisch ist. Im Mittelpunkt stehen die Forderung nach „Remigration“, die Jugendorganisation und Angriffe auf die Demokratie. The post „Remigration“ und Demokratie-Angriffe: Verfassungsschu"
+    },
+    {
+     "titel": "CORRECTIV startet eigene Mastodon-Instanz und wechselt zu Eurosky",
+     "url": "https://correctiv.org/in-eigener-sache/2026/12/15/correctiv-startet-eigene-mastodon-instanz-und-wechselt-zu-eurosky/",
+     "datum": "2026-12-15",
+     "samenvatting": "Wenige Tech-Konzerne bestimmen heute maßgeblich die Regeln der digitalen Öffentlichkeit. CORRECTIV setzt dieser Machtkonzentration etwas entgegen und stärkt offene, dezentrale Alternativen: Wir starten eine eigene Mastodon-Instanz und wechseln zu Eurosky."
+    },
+    {
+     "titel": "„Ausrasten wegen Kleinigkeiten“ Polizei registriert mehr als 30.000 Gewalttaten an Schulen",
+     "url": "https://correctiv.org/aktuelles/bildung/2026/12/15/ausrasten-wegen-kleinigkeiten-polizei-registriert-mehr-als-30-000-gewalttaten-an-schulen/",
+     "datum": "2026-12-15",
+     "samenvatting": "Gewalt ist an Schulen ein gravierendes Problem. Recherchen von CORRECTIV belegen, dass mehr als ein Drittel der Straftaten an Schulen sogenannte Rohheitsdelikte sind. In manchen Bundesländern sind es die Hälfte. Was wirklich hilft."
+    },
+    {
+     "titel": "„Neue Dimension“: Angriffe auf Deutschlands Stromnetze nehmen zu",
+     "url": "https://correctiv.org/aktuelles/hybride-kriegsfuehrung/2026/12/16/angriffe-auf-deutschlands-stromnetze-nehmen-zu-netzbetreiber-warnen-vor-sabotage/",
+     "datum": "2026-12-16",
+     "samenvatting": "Die Zahl der Sabotage-Verdachtsfälle gegen die Strom-Infrastruktur steigt. Netzbetreiber berichten CORRECTIV von einer „deutlichen Zunahme“ und einer „neuen Dimension“ der Angriffe. Grünen-Sicherheitspolitiker Konstantin von Notz warnt vor möglichen Auswirkungen auf hunderttausende Menschen."
+    },
+    {
+     "titel": "Zwei Jahre gegen Desinformation mit der Jugendfeuerwehr: Das Projekt Brandherd Desinformation zieht positive Bilanz",
+     "url": "https://correctiv.org/in-eigener-sache/2026/12/14/zwei-jahre-gegen-desinformation-mit-der-jugendfeuerwehr-das-projekt-brandherd-desinformation-zieht-positive-bilanz/",
+     "datum": "2026-12-14",
+     "samenvatting": "Das Leuchtturm-Projekt von CORRECTIV in Kooperation mit der Deutschen Jugendfeuerwehr hat in den vergangenen zwei Jahren mit Workshops und Lehrmaterialien Medienkompetenz und demokratische Resilienz erfolgreich gestärkt. Eine Fortsetzung wird es zunächst dennoch nicht geben, da die Anschlussförderun"
+    },
+    {
+     "titel": "Russische Hacker nutzten KI für Angriffe in der Ukraine",
+     "url": "https://correctiv.org/aktuelles/russland-ukraine-2/2026/12/14/cyberangriff-aus-dem-kinderzimmer-russische-hacker-nutzten-ki-fuer-angriffe-auf-kyiv-independent-und-andere-ziele/",
+     "datum": "2026-12-14",
+     "samenvatting": "Für den Hacker-Angriff auf die ukrainische Zeitung Kyiv Independent wurde Künstliche Intelligenz genutzt. Es gibt zudem Hinweise, dass es sich bei den Angreifern um russische Teenager handelt. Der Fall zeigt, wie KI die Einstiegshürden für komplexe IT-Angriffe senkt – und damit neue Risiken schafft."
+    },
+    {
+     "titel": "Nach CORRECTIV-Bericht: Verteidigungsministerium prüft China-Verbindungen von Bundeswehr-Universität",
+     "url": "https://correctiv.org/aktuelles/chinas-wissensabschoepfung/2026/12/14/nach-correctiv-bericht-verteidigungsministerium-prueft-china-verbindungen-von-bundeswehr-universitaet/",
+     "datum": "2026-12-14",
+     "samenvatting": "Ein Professor der Universität der Bundeswehr forscht in China mit militärnahen Einrichtungen. Das Verteidigungsministerium will den Fall nun prüfen. Bundestagsabgeordnete fordern Aufklärung – und ein grundlegendes Umdenken. The post Nach CORRECTIV-Bericht: Verteidigungsministerium prüft China-Verbin"
+    },
     {
      "titel": "Sachsen-Anhalt-Monitor: Wo die Demokratie jetzt unter Druck gerät",
      "url": "https://correctiv.org/aktuelles/afd/2026/12/11/sachsen-anhalt-monitor-wo-die-demokratie-jetzt-unter-druck-geraet/",
@@ -449,76 +701,10 @@
      "samenvatting": "Was können wir Desinformation im eigenen Umfeld entgegensetzen? In Faktenforum-Werkstätten in Aachen und Gelsenkirchen trainierten 30 Teilnehmende Recherchemethoden und entwickelten Ideen für ihr Engagement vor Ort."
     },
     {
-     "titel": "Sechstes Datenleck bei Nius: Bankverbindungen und Login-Daten von Abonnenten im Netz",
-     "url": "https://correctiv.org/aktuelles/datenschutz/2026/12/10/sechster-datenleck-bei-nius-bankverbindungen-und-login-daten-von-abonnenten-im-netz/",
-     "datum": "2026-12-10",
-     "samenvatting": "Unbekannte veröffentlichen Bankverbindungen, Rechnungen und Login-Daten zu Kunden von Nius. Der Berliner Datenschutzbeauftragten ist der Vorfall nach Auskunft der Behörde bislang nicht gemeldet worden. Das rechte Portal ignorierte bislang eine Anfrage von CORRECTIV. The post Sechstes Datenleck bei N"
-    },
-    {
-     "titel": "Ein kleiner Staat mit großer Reichweite: Tadschikistans transnationale Repressionen",
-     "url": "https://correctiv.org/aktuelles/international/2026/12/10/ein-kleiner-staat-mit-grosser-reichweite-tadschikistans-transnationale-repressionen/",
-     "datum": "2026-12-10",
-     "samenvatting": "Tadschikistan verfolgt Kritiker auch im Ausland, und Abschiebungen aus Europa helfen dabei. Seit 2023 haben Deutschland, Österreich und Polen mehrere Oppositionelle abgeschoben, die in Tadschikistan zu 7 bis 23 Jahren Haft verurteilt wurden. Der Artikel zeigt, dass deutsche Behörden die Gefahr oft ü"
-    },
-    {
      "titel": "Russische Kriegsmaschinerie: Schweizer Metallhändler sanktioniert",
      "url": "https://correctiv.org/aktuelles/russland-ukraine-2/2026/12/11/russische-kriegsmaschinerie-schweizer-metallhaendler-sanktioniert/",
      "datum": "2026-12-11",
      "samenvatting": "Eine türkische Firma hat trotz EU-Sanktionen nach Russland geliefert. Grossbritannien sanktionierte den Mitbesitzer aus der Schweiz. Er führt auch zwei Firmen im Kanton Zug."
-    },
-    {
-     "titel": "Warum Gasheizungen bald tausende Euro mehr kosten können",
-     "url": "https://correctiv.org/aktuelles/klimawandel/2026/12/09/warum-gasheizungen-bald-tausende-euro-mehr-kosten-koennen/",
-     "datum": "2026-12-09",
-     "samenvatting": "Deutschland muss sich vom Erdgas verabschieden. In dieser Woche verhandelt der Bundestag den Ausstieg aus den Gasnetzen. Doch Teile der Gaswirtschaft kämpfen darum, ihre Leitungen und Geschäftsmodelle möglichst lange zu erhalten. Am Ende könnten Millionen Haushalte die Rechnung bezahlen."
-    },
-    {
-     "titel": "Exklusive Analyse: Trotz Milliardensubventionen – Deutschlands größte Industriekonzerne hinken bei der Energiewende stark hinterher",
-     "url": "https://correctiv.org/aktuelles/wirtschaft/2026/12/10/deutschlands-industrie-hinkt-bei-der-energiewende-trotz-milliardensubventionen-hinterher/",
-     "datum": "2026-12-10",
-     "samenvatting": "Eine Datenanalyse von CORRECTIV zeigt: Trotz milliardenschwerer Subventionen für die Großindustrie setzt sie weiterhin auf Öl, Kohle und Gas. Bei BASF, Shell und Thyssenkrupp lag der Anteil erneuerbarer Energien 2025 teils bei nur rund einem Prozent. The post Exklusive Analyse: Trotz Milliardensubve"
-    },
-    {
-     "titel": "AfD in Sachsen-Anhalt: Was die neue Regierung umsetzen kann",
-     "url": "https://correctiv.org/aktuelles/afd/2026/12/08/afd-in-sachsen-anhalt-was-die-neue-regierung-umsetzen-kann/",
-     "datum": "2026-12-08",
-     "samenvatting": "Die AfD regiert erstmals ein Bundesland. Doch ohne Mehrheit im Landtag kann sie nicht durchregieren. CORRECTIV erklärt, was die neue Landesregierung in Sachsen-Anhalt verändern kann – und wo rechtliche Grenzen liegen. The post AfD in Sachsen-Anhalt: Was die neue Regierung umsetzen kann appeared firs"
-    },
-    {
-     "titel": "Ex-CDUler, Neonazis, ein DDR-Aktivist: Das ist Ulrich Siegmunds Kabinett",
-     "url": "https://correctiv.org/aktuelles/afd/2026/12/08/afd-sachsen-anhalt-kabinett-siegmund-ueberblick/",
-     "datum": "2026-12-08",
-     "samenvatting": "Der erste AfD-Ministerpräsident Ulrich Siegmund hat sein Kabinett berufen. CORRECTIV stellt die neuen Minister vor – und welche Rolle eine „Pokerrunde“ spielt. The post Ex-CDUler, Neonazis, ein DDR-Aktivist: Das ist Ulrich Siegmunds Kabinett appeared first on correctiv.org ."
-    },
-    {
-     "titel": "Überläufer, Wahlgänge, Neuwahlen: Die Szenarien für die Wahl in Sachsen-Anhalt",
-     "url": "https://correctiv.org/aktuelles/afd/2026/12/07/ueberlaeufer-wahlgaenge-neuwahlen-die-szenarien-fuer-die-wahl-in-sachsen-anhalt/",
-     "datum": "2026-12-07",
-     "samenvatting": "Am 8. Dezember wählt der Landtag von Sachsen-Anhalt den Ministerpräsidenten. AfD-Kandidat Siegmund fehlen drei Stimmen, die CDU ringt um ihre Haltung. CORRECTIV erklärt, wie die Wahl abläuft – und in welchem Fall Neuwahlen drohen. The post Überläufer, Wahlgänge, Neuwahlen: Die Szenarien für die Wahl"
-    },
-    {
-     "titel": "Müllbetrüger bei Schüttflix? Wie ein Promi-Start-up aus der Baubranche ins Visier von Ermittlern geriet",
-     "url": "https://correctiv.org/umweltverbrechen-in-nrw/2026/12/07/promi-start-up-aus-baubranche-im-visier-von-ermittlern/",
-     "datum": "2026-12-07",
-     "samenvatting": "Mit den prominenten Markenbotschaftern Sophia Thomalla und Lukas Podolski wollte das Start-up Schüttflix die Baubranche erobern. Jetzt wurde die Firma verkauft. Eine Recherche von CORRECTIV zeigt nun: Leitende Mitarbeiter sollen eine schmutzige Vergangenheit haben. Sie stehen im Verdacht, an Umweltv"
-    },
-    {
-     "titel": "Russlands Kolonialkriege. Kriegsverbrechen als strukturelles Merkmal",
-     "url": "https://correctiv.org/aktuelles/russland-ukraine-2/2026/12/10/russlands-kolonialkriege/",
-     "datum": "2026-12-10",
-     "samenvatting": "Schon der Krieg der Sowjetunion gegen Afghanistan war von Kriegsverbrechen geprägt. Bis heute geschehen sie bei russischen Militäreinsätzen im Ausland und innerhalb der eigenen Grenzen. Ein Grund: Sie werden nie ernsthaft aufgearbeitet, Täter selten bestraft."
-    },
-    {
-     "titel": "Russlands Gewaltmaschine",
-     "url": "https://correctiv.org/aktuelles/russland-ukraine-2/2026/12/10/russlands-gewaltmaschine/",
-     "datum": "2026-12-10",
-     "samenvatting": "Die brutale Gewalt, die von den russischen Streitkräften ausgeht, kommt aus ihrem Inneren. Russische Soldaten sind von Beginn an Grausamkeiten und Verachtung ausgesetzt. Die Rituale der Brutalisierung und Demütigung schwappen in die russische Gesellschaft über."
-    },
-    {
-     "titel": "Der Fall Nikolai",
-     "url": "https://correctiv.org/aktuelles/russland-ukraine-2/2026/12/10/der-fall-nikolai/",
-     "datum": "2026-12-10",
-     "samenvatting": "Als russische Truppen die ukrainische Hafenstadt Cherson besetzten, erledigte Nikolai Botendienste für die ukrainischen Kämpfer. Er wurde erwischt und wegen angeblicher Spionage verurteilt. In der Haft muss er schwere Folter ertragen."
     }
    ],
    "fout": null
@@ -527,20 +713,20 @@
    "id": "ICIJ",
    "url": "https://www.icij.org/feed/",
    "status": "ok",
-   "laatste_pubdate_gezien": "2026-12-10",
+   "laatste_pubdate_gezien": "2026-12-16",
    "n_in_window": 2,
    "items": [
     {
-     "titel": "International watchdog warns of major gap in US fight against money laundering",
-     "url": "https://www.icij.org/investigations/fincen-files/international-watchdog-warns-of-major-gap-in-u-s-fight-against-money-laundering/",
-     "datum": "2026-12-10",
-     "samenvatting": "The Financial Action Task Force knocked Trump admin exemptions to the Corporate Transparency Act — changes now being challenged in court."
+     "titel": "Cuts hollowed out agencies fighting a record wave of scams, watchdog finds",
+     "url": "https://www.icij.org/news/2026/12/cuts-hollowed-out-agencies-fighting-a-record-wave-of-scams-watchdog-finds/",
+     "datum": "2026-12-16",
+     "samenvatting": "The Government Accountability Office, Congress's nonpartisan watchdog, says agencies that fight fraud have lost staff and expertise as reported fraud losses passed $19 billion."
     },
     {
-     "titel": "ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub",
-     "url": "https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/",
-     "datum": "2026-12-08",
-     "samenvatting": "Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records."
+     "titel": "EU states are shirking requirements to bolster access to beneficial ownership registries",
+     "url": "https://www.icij.org/news/2026/12/eu-states-are-shirking-requirements-to-bolster-access-to-beneficial-ownership-registries/",
+     "datum": "2026-12-15",
+     "samenvatting": "The legal deadline for countries to give journalists and NGOs access to the data passed in July. Months later, most member states still haven’t complied."
     }
    ],
    "fout": null
@@ -549,14 +735,14 @@
    "id": "BELLINGCAT",
    "url": "https://www.bellingcat.com/feed/",
    "status": "ok",
-   "laatste_pubdate_gezien": "2026-12-05",
+   "laatste_pubdate_gezien": "2026-12-16",
    "n_in_window": 1,
    "items": [
     {
-     "titel": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
-     "url": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/",
-     "datum": "2026-12-05",
-     "samenvatting": "This article was co-published with the US nonprofit newsroom 100 Days in Appalachia. The last day of Frank Catone’s life seemed like an ordinary one. The 63-year-old was in his pale blue home in Knoxville, Tennessee, with his housemate, Theresa Hemphill, when a neighbour stopped by to drop off dog s"
+     "titel": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
+     "url": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/",
+     "datum": "2026-12-16",
+     "samenvatting": "This article is the result of a collaboration with Jeune Afrique. You can find their corresponding piece here. Livio Spaini, Nicole Kies, Mathis Noizet and Riccardo Giannardi from Bellingcat’s volunteer community contributed to this report. In September, Kyrylo Budanov, the head of the Office of the"
     }
    ],
    "fout": null
@@ -574,9 +760,105 @@
    "id": "RUSI-CFCS",
    "url": "https://www.rusi.org/rss/latest-publications.xml",
    "status": "ok",
-   "laatste_pubdate_gezien": "2026-12-11",
-   "n_in_window": 14,
+   "laatste_pubdate_gezien": "2026-12-18",
+   "n_in_window": 19,
    "items": [
+    {
+     "titel": "Europe’s Siloed Approach to Deterrence Risks Communicating Impotence",
+     "url": "https://www.rusi.org/explore-our-research/publications/commentary/europes-siloed-approach-deterrence-risks-communicating-impotence",
+     "datum": "2026-12-18",
+     "samenvatting": "The emphasis on incident response rather than coherent messaging is emboldening Russia in ways that risk triggering escalation."
+    },
+    {
+     "titel": "China Wants to Run the World’s Seabeds. Who Will Stop Them?",
+     "url": "https://www.rusi.org/explore-our-research/publications/commentary/china-wants-run-worlds-seabeds-who-will-stop-them",
+     "datum": "2026-12-18",
+     "samenvatting": "China plans to dominate the subsea domain. Learning from – and working with – Taiwan is critical to meeting the challenge."
+    },
+    {
+     "titel": "The Utility of a Cyber Force",
+     "url": "https://www.rusi.org/explore-our-research/publications/commentary/utility-cyber-force",
+     "datum": "2026-12-17",
+     "samenvatting": "The UK’s National Cyber Force should operate through cyberspace, not in it, using offensive cyber as a lever of foreign policy rather than fighting hackers."
+    },
+    {
+     "titel": "‘The Minions’ – Iran and North Korea Threaten UK Financial Security",
+     "url": "https://www.rusi.org/explore-our-research/publications/commentary/minions-iran-and-north-korea-threaten-uk-financial-security",
+     "datum": "2026-12-17",
+     "samenvatting": "Russia is the primary focus of London, but the new UK National Risk Assessment of Proliferation Financing highlights the enduring threat from Tehran and Pyongyang."
+    },
+    {
+     "titel": "Who Decides When Allied Navies Act?",
+     "url": "https://www.rusi.org/explore-our-research/publications/rusi-newsbrief/who-decides-when-allied-navies-act",
+     "datum": "2026-12-17",
+     "samenvatting": "Britain and Norway plan a combined frigate fleet. Settling who may direct its ships would turn earlier warning at sea into time to respond lawfully."
+    },
+    {
+     "titel": "Unchartered Waters: The Regulatory Gap in Nuclear-Powered Commercial Shipping",
+     "url": "https://www.rusi.org/networks/uk-poni/nuclear-reactions/unchartered-waters-regulatory-gap-nuclear-powered-commercial-shipping",
+     "datum": "2026-12-17",
+     "samenvatting": "Nuclear-powered commercial ships could be at sea by the early 2030s, yet no framework governs their security. Regulators must act now to give vendors certainty."
+    },
+    {
+     "titel": "Recording: RUSI/Atlantic Council Cloud Sovereignty",
+     "url": "https://www.rusi.org/research-event-recordings/recording-rusiatlantic-council-cloud-sovereignty",
+     "datum": "2026-12-16",
+     "samenvatting": "A webinar discussing the launch of the RUSI/Atlantic Council Cloud Sovereignty Dataset."
+    },
+    {
+     "titel": "Episode 136: Inside NATO's 2026 Cyber Coalition Exercise",
+     "url": "https://www.rusi.org/podcasts/global-security-briefing/episode-136-inside-natos-2026-cyber-coalition-exercise",
+     "datum": "2026-12-16",
+     "samenvatting": "James Sullivan and Prerana Joshi discuss Cyber Coalition, NATO's annual collective cyber defence exercise, to explore how the alliance protects critical infrastructure from cyber-attacks."
+    },
+    {
+     "titel": "Breaking Together: An Anglo-French Answer to NATO's Deep-Strike Challenge",
+     "url": "https://www.rusi.org/explore-our-research/publications/commentary/breaking-together-anglo-french-answer-natos-deep-strike-challenge",
+     "datum": "2026-12-16",
+     "samenvatting": "An Anglo-French targeting cell, assured cruise-missile stockpile and annual exercise could give NATO a deep-strike capability now, while Europe builds its own."
+    },
+    {
+     "titel": "Does the UK National Cyber Action Plan Meet the ‘National Reckoning’?",
+     "url": "https://www.rusi.org/explore-our-research/publications/commentary/does-uk-national-cyber-action-plan-meet-national-reckoning",
+     "datum": "2026-12-16",
+     "samenvatting": "Delayed by more than a year, the UK’s National Cyber Action Plan consolidates policy commitments to be delivered over the next two years but falls short of the ‘national reckoning’ ministers describe."
+    },
+    {
+     "titel": "Countering Ransomware: Government Interventions, 1989–2026",
+     "url": "https://www.rusi.org/explore-our-research/publications/insights-papers/countering-ransomware-government-interventions-1989-2026",
+     "datum": "2026-12-16",
+     "samenvatting": "Governments' ransomware response has evolved from isolated policing to coordinated campaigns targeting criminals, infrastructure, finance and victim resilience."
+    },
+    {
+     "titel": "Oral Evidence to the House of Lords Liaison Committee on Fraud",
+     "url": "https://www.rusi.org/explore-our-research/publications/external-publications/oral-evidence-house-lords-liaison-committee-fraud",
+     "datum": "2026-12-15",
+     "samenvatting": "Georgia Jones, Research Analyst at the Centre for Finance and Security at RUSI, gave oral evidence to the House of Lords Liaison Committee as part of its follow-up to the 2022 report of the Fraud Act 2006 and Digital Fraud Committee. Her evidence built on the Centre's written submission to the inqui"
+    },
+    {
+     "titel": "The Accidental Conscript: Lessons from Turkey for UK National Service",
+     "url": "https://www.rusi.org/explore-our-research/publications/commentary/accidental-conscript-lessons-turkey-uk-national-service",
+     "datum": "2026-12-15",
+     "samenvatting": "When a British taxi driver unexpectedly found himself completing military service in Turkey, it prompted a question: might the UK be asking the wrong question about national service?"
+    },
+    {
+     "titel": "Episode 7: Small Wars in Eras of Great Power Competition: Prof Jacob Shapiro",
+     "url": "https://www.rusi.org/podcasts/talking-strategy/episode-7-small-wars-eras-great-power-competition-prof-jacob-shapiro",
+     "datum": "2026-12-15",
+     "samenvatting": "Great power competition conjures images of big wars, but competition frequently manifests in smaller conflicts where the risks of escalation can be managed."
+    },
+    {
+     "titel": "Recording: Annual CDS Lecture 2026",
+     "url": "https://www.rusi.org/members-event-recordings/recording-annual-cds-lecture-2026",
+     "datum": "2026-12-14",
+     "samenvatting": "Our flagship Annual Chief of the Defence Staff Lecture examining the state of our Armed Forces and the security challenges shaping our future, given by Air Chief Marshal Sir Richard Knighton."
+    },
+    {
+     "titel": "Serbian Defence Industry Disaster: New Government's Extraordinary Challenge",
+     "url": "https://www.rusi.org/explore-our-research/publications/commentary/serbian-defence-industry-disaster-new-governments-extraordinary-challenge",
+     "datum": "2026-12-14",
+     "samenvatting": "The Barič catastrophe presents Serbia’s incoming leadership with a formidable strategic and institutional challenge, underscoring the importance of closer cooperation with Western partners."
+    },
     {
      "titel": "The AI Cyber Security Hot Mess, and How to Read It",
      "url": "https://www.rusi.org/explore-our-research/publications/commentary/ai-cyber-security-hot-mess-and-how-read-it",
@@ -594,72 +876,6 @@
      "url": "https://www.rusi.org/explore-our-research/publications/insights-papers/western-sanctions-and-russias-defence-industrial-complex",
      "datum": "2026-12-11",
      "samenvatting": "Western sanctions have raised costs and weakened Russia’s arms supply chains. Discover where EU, UK, US and G7 enforcement could have greater impact."
-    },
-    {
-     "titel": "The European Man is No Longer a Soldier",
-     "url": "https://www.rusi.org/explore-our-research/publications/rusi-newsbrief/european-man-no-longer-soldier",
-     "datum": "2026-12-10",
-     "samenvatting": "Europe is rearming. But is it ready to fight – and endure – a war? A conversation with Edward N Luttwak on who will fight for Europe."
-    },
-    {
-     "titel": "Minding the Fault Lines: What Sweden Offers UK Information Defence",
-     "url": "https://www.rusi.org/explore-our-research/publications/commentary/minding-fault-lines-what-sweden-offers-uk-information-defence",
-     "datum": "2026-12-10",
-     "samenvatting": "Hostile states target social division, not belief. Sweden’s approach suggests Britain’s new information defence centre should focus on grievances and trust deficits."
-    },
-    {
-     "titel": "Defence Spending: Can the UK Government Win the National Conversation?",
-     "url": "https://www.rusi.org/explore-our-research/publications/commentary/defence-spending-can-uk-government-win-national-conversation",
-     "datum": "2026-12-10",
-     "samenvatting": "The UK government has begun making the case for higher defence spending, but persuading Britons to accept the personal costs will be far harder."
-    },
-    {
-     "titel": "Countering the Financing of Political Interference",
-     "url": "https://www.rusi.org/explore-our-research/publications/research-papers/countering-financing-political-interference",
-     "datum": "2026-12-10",
-     "samenvatting": "This paper provides a practical framework for understanding, identifying and countering the financing of political interference to strengthen democratic resilience."
-    },
-    {
-     "titel": "Can Government Keep Up with the Impact of Technology on Global Finance?",
-     "url": "https://www.rusi.org/explore-our-research/publications/commentary/can-government-keep-impact-technology-global-finance",
-     "datum": "2026-12-09",
-     "samenvatting": "As technology transforms global finance, governments must look beyond regulation to shape change through public debate, investment and stronger institutions."
-    },
-    {
-     "titel": "Missiles or Medicines? The Health–Defence Security Trade-Off",
-     "url": "https://www.rusi.org/explore-our-research/publications/commentary/missiles-or-medicines-health-defence-security-trade",
-     "datum": "2026-12-09",
-     "samenvatting": "Cutting health aid to fund defence may help deter Russia, but it risks weakening UK pandemic preparedness, conflict prevention and soft power."
-    },
-    {
-     "titel": "Episode 135: The View from Doha: What the Gulf Wants from Europe",
-     "url": "https://www.rusi.org/podcasts/global-security-briefing/episode-135-view-doha-what-gulf-wants-europe",
-     "datum": "2026-12-08",
-     "samenvatting": "Three experts on Middle East security join Dr Burcu Özçelik at the Doha Forum to discuss US–Iran diplomacy and Europe's role in the Gulf region."
-    },
-    {
-     "titel": "Future Trajectories of Ransomware and Government Countermeasures",
-     "url": "https://www.rusi.org/explore-our-research/publications/external-publications/future-trajectories-ransomware-and-government-countermeasures",
-     "datum": "2026-12-08",
-     "samenvatting": "This report looks forward by examining how the interaction between government intervention and criminal adaptation may evolve, and how changing technological conditions could influence that interaction. The analysis focuses on possible developments over the next three years, from 2026 to 2029."
-    },
-    {
-     "titel": "Estonia's Border Closure and the Limits of Europe's Reactive Approach",
-     "url": "https://www.rusi.org/explore-our-research/publications/commentary/estonias-border-closure-and-limits-europes-reactive-approach",
-     "datum": "2026-12-07",
-     "samenvatting": "Estonia’s border closure exposes a wider dilemma: measures to constrain Russian covert operations may give Moscow scope to adapt its strategy and interfere politically."
-    },
-    {
-     "titel": "Research Security Policies for Universities Need Evidence, Not Caricature",
-     "url": "https://www.rusi.org/explore-our-research/publications/commentary/research-security-policies-universities-need-evidence-not-caricature",
-     "datum": "2026-12-07",
-     "samenvatting": "UK research security policy rests too heavily on anecdote. New evidence shows academics in UK universities take security seriously but need better support."
-    },
-    {
-     "titel": "Putin has built a Kalashnikov economy only fit for war",
-     "url": "https://www.rusi.org/explore-our-research/publications/external-publications/putin-has-built-kalashnikov-economy-only-fit-war",
-     "datum": "2026-12-05",
-     "samenvatting": "\"Putin ... is cannibalising a poorer economy to pay for its war in Ukraine and its confrontation with the West. The longer he persists, the poorer the average Russian will be and the further Russia will slip behind other major global economies. Time can work in Europe's favour, but only if it invest"
     }
    ],
    "fout": null
@@ -668,32 +884,32 @@
    "id": "CHAINALYSIS",
    "url": "https://www.chainalysis.com/blog/feed/",
    "status": "ok",
-   "laatste_pubdate_gezien": "2026-12-11",
+   "laatste_pubdate_gezien": "2026-12-17",
    "n_in_window": 4,
    "items": [
+    {
+     "titel": "EU 22nd Russia Sanctions Package Targets KuCoin, Kyrgyzstan-Based Crypto Providers",
+     "url": "https://www.chainalysis.com/blog/european-union-22nd-russia-sanctions-packages-crypto/",
+     "datum": "2026-12-17",
+     "samenvatting": "Summary The EU’s 22nd sanctions package imposes transaction bans on additional crypto service providers, payment networks, credit institutions, and companies… The post EU 22nd Russia Sanctions Package Targets KuCoin, Kyrgyzstan-Based Crypto Providers appeared first on Chainalysis ."
+    },
+    {
+     "titel": "Crypto Theft Tops $10 Billion Amid Rising Nation-State and AI Threats",
+     "url": "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/",
+     "datum": "2026-12-17",
+     "samenvatting": "Summary Crypto theft hit a record $10 billion in 2026. Losses more than doubled year over year, fueled by major… The post Crypto Theft Tops $10 Billion Amid Rising Nation-State and AI Threats appeared first on Chainalysis ."
+    },
+    {
+     "titel": "The Chainalysis 2026 Geography of Crypto Report (Part 2 of 2): Podcast Ep. 178",
+     "url": "https://www.chainalysis.com/blog/2026-geography-of-crypto-report-part-2-ep-178/",
+     "datum": "2026-12-14",
+     "samenvatting": "What does crypto adoption look like when people need to move money, preserve wealth or access financial markets? In Part… The post The Chainalysis 2026 Geography of Crypto Report (Part 2 of 2): Podcast Ep. 178 appeared first on Chainalysis ."
+    },
     {
      "titel": "$30 Billion in Quantum-Vulnerable Bitcoin Moved to Safer Addresses Since AI Warning",
      "url": "https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/",
      "datum": "2026-12-11",
      "samenvatting": "Summary More than $30 billion in bitcoin moved out of quantum-vulnerable addresses in about a week, across 610,000+ transactions. That… The post $30 Billion in Quantum-Vulnerable Bitcoin Moved to Safer Addresses Since AI Warning appeared first on Chainalysis ."
-    },
-    {
-     "titel": "Chainalysis Targets Scam Centers in Thai Police’s ‘Operation Disruption Week’",
-     "url": "https://www.chainalysis.com/blog/operation-disruption-week-myanmar-scam-centers/",
-     "datum": "2026-12-09",
-     "samenvatting": "Chainalysis recently joined the FBI and Thai law enforcement investigators at the Royal Thai Police’s Anti-Cyber Scam Center (ACSC) in… The post Chainalysis Targets Scam Centers in Thai Police’s ‘Operation Disruption Week’ appeared first on Chainalysis ."
-    },
-    {
-     "titel": "Spain Builds Public-Sector Capacity to Investigate Crypto Crime",
-     "url": "https://www.chainalysis.com/blog/spain-public-sector-crypto-crime-investigation-training/",
-     "datum": "2026-12-09",
-     "samenvatting": "Chainalysis is proud to have co-hosted a multi-day training session on combating crypto crime with Spain’s Intelligence Center against Terrorism… The post Spain Builds Public-Sector Capacity to Investigate Crypto Crime appeared first on Chainalysis ."
-    },
-    {
-     "titel": "Earning Trust in the New Era of Cyberthreats",
-     "url": "https://www.chainalysis.com/blog/earning-trust-in-the-new-era-of-cyberthreats/",
-     "datum": "2026-12-07",
-     "samenvatting": "“The bomber will always get through,” said former British Prime Minister Stanley Baldwin in 1932. He was warning that Britain’s… The post Earning Trust in the New Era of Cyberthreats appeared first on Chainalysis ."
     }
    ],
    "fout": null
@@ -711,20 +927,44 @@
    "id": "GI-TOC",
    "url": "https://globalinitiative.net/feed/",
    "status": "ok",
-   "laatste_pubdate_gezien": "2026-12-10",
-   "n_in_window": 2,
+   "laatste_pubdate_gezien": "2026-12-18",
+   "n_in_window": 6,
    "items": [
     {
-     "titel": "Human smuggling and trafficking in North Africa and the Sahel – 2026",
-     "url": "https://globalinitiative.net/analysis/human-smuggling-and-trafficking-in-north-africa-and-the-sahel-2026/",
-     "datum": "2026-12-10",
-     "samenvatting": "The post Human smuggling and trafficking in North Africa and the Sahel – 2026 appeared first on Global Initiative ."
+     "titel": "Kinship and crime: Arabic-speaking criminal networks in Germany",
+     "url": "https://globalinitiative.net/analysis/kinship-crime-arabic-speaking-criminal-networks-germany/",
+     "datum": "2026-12-18",
+     "samenvatting": "The post Kinship and crime: Arabic-speaking criminal networks in Germany appeared first on Global Initiative ."
     },
     {
-     "titel": "Mexico’s balancing act on organized crime",
-     "url": "https://globalinitiative.net/analysis/mexicos-balancing-act-on-organized-crime/",
-     "datum": "2026-12-07",
-     "samenvatting": "The post Mexico’s balancing act on organized crime appeared first on Global Initiative ."
+     "titel": "Crime with a money-back guarantee",
+     "url": "https://globalinitiative.net/analysis/crime-as-a-service-guarantee-platforms/",
+     "datum": "2026-12-17",
+     "samenvatting": "The post Crime with a money-back guarantee appeared first on Global Initiative ."
+    },
+    {
+     "titel": "Mekong Risk Monitor #4",
+     "url": "https://globalinitiative.net/analysis/mekong-risk-monitor-4/",
+     "datum": "2026-12-16",
+     "samenvatting": "The post Mekong Risk Monitor #4 appeared first on Global Initiative ."
+    },
+    {
+     "titel": "The Fall of Port-au-Prince",
+     "url": "https://globalinitiative.net/analysis/the-fall-of-port-au-prince/",
+     "datum": "2026-12-15",
+     "samenvatting": "The post The Fall of Port-au-Prince appeared first on Global Initiative ."
+    },
+    {
+     "titel": "Western Cape gang monitor – Issue 11",
+     "url": "https://globalinitiative.net/analysis/western-cape-gang-monitor-issue-11/",
+     "datum": "2026-12-15",
+     "samenvatting": "The post Western Cape gang monitor – Issue 11 appeared first on Global Initiative ."
+    },
+    {
+     "titel": "Rethinking disengagement from gangs in Haiti",
+     "url": "https://globalinitiative.net/analysis/haiti-gang-disengagement-reintegration/",
+     "datum": "2026-12-14",
+     "samenvatting": "The post Rethinking disengagement from gangs in Haiti appeared first on Global Initiative ."
     }
    ],
    "fout": null
@@ -733,20 +973,20 @@
    "id": "INSIGHTCRIME",
    "url": "https://insightcrime.org/feed/",
    "status": "ok",
-   "laatste_pubdate_gezien": "2026-12-10",
+   "laatste_pubdate_gezien": "2026-12-17",
    "n_in_window": 2,
    "items": [
     {
-     "titel": "GameChangers 2026: Measuring the Impact of the War on Crime | The InSight Take",
-     "url": "https://insightcrime.org/news/gamechangers-2026-impact-of-war-on-crime-insight-take/",
-     "datum": "2026-12-10",
-     "samenvatting": "GameChangers 2026: Measuring the Impact of the War on Crime | The InSight Take Washington’s security agenda shaped the fight against organized crime in 2026, with Maduro’s capture and military strikes on vessels suspected of drug trafficking. The post GameChangers 2026: Measuring the Impact of the W"
+     "titel": "Terror Label Fails to Silence Honduras’s Devil’s Cartel",
+     "url": "https://insightcrime.org/news/terror-label-fails-to-silence-hondurass-devils-cartel/",
+     "datum": "2026-12-17",
+     "samenvatting": "An emerging criminal group in Honduras has responded to being targeted as a terrorist organization with a string of attacks in the department of Yoro as the government’s hard-line security strategies face a violent backlash."
     },
     {
-     "titel": "How Colombian Cocaine Is Flowing Through Central America to Europe",
-     "url": "https://insightcrime.org/news/how-colombian-cocaine-flows-through-central-america-to-europe/",
-     "datum": "2026-12-08",
-     "samenvatting": "How Colombian Cocaine Is Flowing Through Central America to Europe Panama and Costa Rica have shifted from being traditional corridors on US-bound drug trafficking routes to playing an increasingly significant role in the shipment of cocaine to Europe. The post How Colombian Cocaine Is Flowing Throu"
+     "titel": "Will Pipo Stand Trial in Ecuador for Villavicencio Murder?",
+     "url": "https://insightcrime.org/news/will-pipo-stand-trial-ecuador-for-villavicencio-murder/",
+     "datum": "2026-12-14",
+     "samenvatting": "Wilmer Geovanny Chavarría Barré, alias “Pipo,” has been charged with one of the most notorious murders in Ecuadorian history, but whether he will face trial now hangs on a decision from Spanish courts."
     }
    ],
    "fout": null
@@ -755,9 +995,22 @@
    "id": "TAXJUSTICE",
    "url": "https://taxjustice.net/feed/",
    "status": "ok",
-   "laatste_pubdate_gezien": "2026-12-03",
-   "n_in_window": 0,
-   "items": [],
+   "laatste_pubdate_gezien": "2026-12-16",
+   "n_in_window": 2,
+   "items": [
+    {
+     "titel": "2026: From demanding the impossible to reshaping the global tax system",
+     "url": "https://taxjustice.net/2026/12/16/2026-from-demanding-the-impossible-to-reshaping-the-global-tax-system/",
+     "datum": "2026-12-16",
+     "samenvatting": "As 2026 draws to a close, the struggle over who gets to write the rules of the global economy, who contributes to public revenues and who benefits from them has rarely been more consequential. Against a backdrop of mounting pressures on public finances, deepening inequalities and resistance to more "
+    },
+    {
+     "titel": "Rudolf Elmer: the Rebirth of Swiss Banking Secrecy",
+     "url": "https://taxjustice.net/2026/12/14/rudolf-elmer-the-rebirth-of-swiss-banking-secrecy/",
+     "datum": "2026-12-14",
+     "samenvatting": "We’ve written previously about whistleblower Rudolph Elmer and his offshore experiences. In Switzerland, as in various secrecy jurisdictions, breaking bank secrecy is deemed a criminal offence, incurring penalties that include imprisonment and fines. Those who stand up against immoral, and very ofte"
+    }
+   ],
    "fout": null
   }
  ]
